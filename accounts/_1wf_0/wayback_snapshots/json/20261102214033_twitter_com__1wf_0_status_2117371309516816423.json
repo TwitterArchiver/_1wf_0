@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2117371309516816423",
+    "created_at": "2026-11-02T21:40:33.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T22:40:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117371309516816423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2062087979854950400",
+          "start": 3,
+          "username": "clldq_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117371309516816423",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117103940852682771",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @clldq_: すぐに嫉妬するし束縛するし拗ねるしワガママ言う"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2117371309516816423",
+        "created_at": "2026-11-02T21:40:33.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T22:40:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117371309516816423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2062087979854950400",
+              "start": 3,
+              "username": "clldq_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117371309516816423",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117103940852682771",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @clldq_: すぐに嫉妬するし束縛するし拗ねるしワガママ言う"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2062087979854950400",
+        "conversation_id": "2117103940852682771",
+        "created_at": "2026-11-02T03:58:08.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:58:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117103940852682771"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117103940852682771",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2583,
+          "like_count": 153,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "すぐに嫉妬するし束縛するし拗ねるしワガママ言う"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2117371309516816423",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 111,
+          "like_count": 901,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 399
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T08:25:30.000Z",
+        "description": "病み垢 ︎︎♀ 通話△ L DM◎ 口悪",
+        "id": "2062087979854950400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117288595950293493",
+        "name": "ろぜ",
+        "pinned_tweet_id": "2117125360139792732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062087979854950400/1788184035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117289213729423360/hnThCReW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 65,
+          "like_count": 685,
+          "listed_count": 2,
+          "media_count": 3,
+          "tweet_count": 286
+        },
+        "url": "",
+        "username": "clldq_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

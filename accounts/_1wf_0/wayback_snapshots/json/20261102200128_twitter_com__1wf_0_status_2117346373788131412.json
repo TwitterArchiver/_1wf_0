@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2117346373788131412",
+    "created_at": "2026-11-02T20:01:28.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T21:01:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117346373788131412"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "808815200707092481",
+          "start": 3,
+          "username": "mdz3_w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117346373788131412",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117197015281180739",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mdz3_w: あんな事を言わなければ、しなければ、まだ一緒にいれたんじゃないのかという今更考えてもどうしようもない事ばかり考えてしまう。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2117346373788131412",
+        "created_at": "2026-11-02T20:01:28.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:01:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117346373788131412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "808815200707092481",
+              "start": 3,
+              "username": "mdz3_w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117346373788131412",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117197015281180739",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mdz3_w: あんな事を言わなければ、しなければ、まだ一緒にいれたんじゃないのかという今更考えてもどうしようもない事ばかり考えてしまう。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "808815200707092481",
+        "conversation_id": "2117197015281180739",
+        "created_at": "2026-11-02T10:07:58.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:07:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117197015281180739"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117197015281180739",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 7463,
+          "like_count": 280,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "あんな事を言わなければ、しなければ、まだ一緒にいれたんじゃないのかという今更考えてもどうしようもない事ばかり考えてしまう。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2117346373788131412",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 111,
+          "like_count": 891,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 397
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-13T23:25:45.000Z",
+        "description": "",
+        "id": "808815200707092481",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117246248659104101",
+        "name": "Y",
+        "pinned_tweet_id": "2108327248940171612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/808815200707092481/1789563024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098230188165492736/ZkW56soj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1580,
+          "following_count": 118,
+          "like_count": 3842,
+          "listed_count": 4,
+          "media_count": 2,
+          "tweet_count": 508
+        },
+        "url": "",
+        "username": "mdz3_w",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

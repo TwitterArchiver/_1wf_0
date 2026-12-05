@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2117344045404184614",
+    "created_at": "2026-11-02T19:52:13.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T20:52:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117344045404184614"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1878142610805788672",
+          "start": 3,
+          "username": "yukinoo_123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117344045404184614",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117259185075413353",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yukinoo_123: 跟前任分手之后深刻领悟到的一点是大部分男人根本不需要一个女孩所谓的真心 就像鱼不需要自行车 哪怕是汽车火箭鱼全部都不需要。\n另一个点是 一个人有一万块只给我花一千块会比一个人有一百块给我花一百块更让我开心 所以我也不再需要像他这样的人的感情了…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2117344045404184614",
+        "created_at": "2026-11-02T19:52:13.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:52:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117344045404184614"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1878142610805788672",
+              "start": 3,
+              "username": "yukinoo_123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117344045404184614",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117259185075413353",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yukinoo_123: 跟前任分手之后深刻领悟到的一点是大部分男人根本不需要一个女孩所谓的真心 就像鱼不需要自行车 哪怕是汽车火箭鱼全部都不需要。\n另一个点是 一个人有一万块只给我花一千块会比一个人有一百块给我花一百块更让我开心 所以我也不再需要像他这样的人的感情了…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878142610805788672",
+        "conversation_id": "2117259185075413353",
+        "created_at": "2026-11-02T14:15:01.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117259185075413353"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117259185075413353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 6067,
+          "like_count": 217,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "跟前任分手之后深刻领悟到的一点是大部分男人根本不需要一个女孩所谓的真心 就像鱼不需要自行车 哪怕是汽车火箭鱼全部都不需要。\n另一个点是 一个人有一万块只给我花一千块会比一个人有一百块给我花一百块更让我开心 所以我也不再需要像他这样的人的感情了 哪怕对他来说是很高浓度的偏爱我也依旧不需要"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2117344045404184614",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 111,
+          "like_count": 882,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 395
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-11T18:11:28.000Z",
+        "description": "纯绿 不看吊不看逼不线下\n不回就是没看见\n匿名提问🔗 https://t.co/pTsNSyYIuO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/7hooi",
+                "end": 50,
+                "expanded_url": "https://ngl.link/7hooi",
+                "start": 27,
+                "url": "https://t.co/pTsNSyYIuO"
+              }
+            ]
+          }
+        },
+        "id": "1878142610805788672",
+        "is_identity_verified": false,
+        "location": "不与傻瓜论短长。问我约不约的你全家死完了",
+        "most_recent_tweet_id": "2117296435955732878",
+        "name": "可不可以你把我宠坏",
+        "pinned_tweet_id": "2104194730712297866",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878142610805788672/1790527643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114661060418441216/G24zxm6-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5238,
+          "following_count": 391,
+          "like_count": 4397,
+          "listed_count": 10,
+          "media_count": 313,
+          "tweet_count": 4850
+        },
+        "url": "",
+        "username": "yukinoo_123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2116203747080814599",
+    "created_at": "2026-10-30T16:21:05.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T17:21:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116203747080814599"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/vin_et_mois/st…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/vin_et_mois/status/2115752759064764757",
+          "start": 8,
+          "url": "https://t.co/Wk01CbiKSG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116203747080814599",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115752759064764757",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操我都想砍死 https://t.co/Wk01CbiKSG"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2116203747080814599",
+        "created_at": "2026-10-30T16:21:05.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:21:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116203747080814599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/vin_et_mois/st…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/vin_et_mois/status/2115752759064764757",
+              "start": 8,
+              "url": "https://t.co/Wk01CbiKSG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116203747080814599",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115752759064764757",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操我都想砍死 https://t.co/Wk01CbiKSG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1081865803115294720",
+        "conversation_id": "2115752759064764757",
+        "created_at": "2026-10-29T10:29:01.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:29:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115752759064764757"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115752759064764757",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 211,
+          "impression_count": 611063,
+          "like_count": 6963,
+          "quote_count": 45,
+          "reply_count": 518,
+          "retweet_count": 327
+        },
+        "reply_settings": "everyone",
+        "text": "绿帽的爽点到底在哪，如果我老公出轨我已经疯狂尖叫痛哭了，狠不得开车撞死这两个贱人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2116203747080814599",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 111,
+          "like_count": 869,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 386
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-06T10:51:22.000Z",
+        "description": "我就是玻璃心呀你们不要伤害我\n此号只会逼话多\n图片号@easa_almannaei",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 26,
+                "username": "easa_almannaei"
+              }
+            ]
+          }
+        },
+        "id": "1081865803115294720",
+        "is_identity_verified": false,
+        "location": "🚪",
+        "most_recent_tweet_id": "2116186040465854701",
+        "name": "玻璃心",
+        "pinned_tweet_id": "2114780681280815166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1081865803115294720/1792707220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113391896622166016/CJu6avKT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 36,
+          "like_count": 6255,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 1844
+        },
+        "url": "",
+        "username": "vin_et_mois",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

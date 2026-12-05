@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2106780116236062784",
+    "created_at": "2026-10-04T16:14:56.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T17:14:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106780116236062784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1573015433879654401",
+          "start": 3,
+          "username": "Eru_xox"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106780116236062784",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106611827442684358",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Eru_xox: 早く会いたいよしよしされたい今"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2106780116236062784",
+        "created_at": "2026-10-04T16:14:56.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:14:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106780116236062784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1573015433879654401",
+              "start": 3,
+              "username": "Eru_xox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106780116236062784",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106611827442684358",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Eru_xox: 早く会いたいよしよしされたい今"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1573015433879654401",
+        "conversation_id": "2106611827442684358",
+        "created_at": "2026-10-04T05:06:13.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:06:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106611827442684358"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106611827442684358",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 6102,
+          "like_count": 404,
+          "quote_count": 8,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "早く会いたいよしよしされたい今"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2106780116236062784",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 104,
+          "like_count": 670,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 268
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T18:25:44.000Z",
+        "description": "だーりん▷▶ @ikuyr_333 ┊︎相互がんばります",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "ikuyr_333"
+              }
+            ]
+          }
+        },
+        "id": "1573015433879654401",
+        "is_identity_verified": false,
+        "location": "今世も来世も私は貴方を選びたい",
+        "most_recent_tweet_id": "2106656379973087665",
+        "name": "無瑠",
+        "pinned_tweet_id": "2094432689260806279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573015433879654401/1788112408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086283842084900864/PtyFwzmI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 96,
+          "like_count": 956,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 1293
+        },
+        "url": "",
+        "username": "Eru_xox",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

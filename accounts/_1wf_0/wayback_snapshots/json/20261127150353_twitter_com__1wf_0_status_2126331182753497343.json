@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2126037760570200171",
+    "created_at": "2026-11-27T15:03:53.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:03:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126331182753497343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2083071522986766336",
+          "start": 0,
+          "username": "JohnMcCaino9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126331182753497343",
+    "in_reply_to_user_id": "2083071522986766336",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126037760570200171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JohnMcCaino9 摸摸你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2126037760570200171",
+        "created_at": "2026-11-27T15:03:53.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:03:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126331182753497343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2083071522986766336",
+              "start": 0,
+              "username": "JohnMcCaino9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126331182753497343",
+        "in_reply_to_user_id": "2083071522986766336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126037760570200171",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JohnMcCaino9 摸摸你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083071522986766336",
+        "conversation_id": "2126037760570200171",
+        "created_at": "2026-11-26T19:37:56.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:37:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126037760570200171"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126037760570200171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢给我赞助的好心人，你们就像萤火虫一样，来我这个阴暗的地方给了我一些光亮，好温暖，好舒服。今年不想死了。谢谢你们😭😘"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2126331182753497343",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 149,
+          "like_count": 1072,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-31T06:05:55.000Z",
+        "description": "抑郁双相焦虑症患者，精神病患者\n我的账号我想发啥就发啥\n说教我的人父母都上天了\n骂我的人父母都上天了",
+        "id": "2083071522986766336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126292745862156385",
+        "name": "さんさん",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083071522986766336/1795652801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126040544602386432/2dglo5kJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 127,
+          "like_count": 1006,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 242
+        },
+        "url": "",
+        "username": "JohnMcCaino9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

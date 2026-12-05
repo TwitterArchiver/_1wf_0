@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2124093424148324362",
+    "created_at": "2026-11-21T11:35:45.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:35:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124104476340736326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1999038324250648576",
+          "start": 0,
+          "username": "4m_rei6193"
+        },
+        {
+          "end": 28,
+          "id": "2090037143972593664",
+          "start": 12,
+          "username": "Acetaffyismymom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124104476340736326",
+    "in_reply_to_user_id": "1999038324250648576",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124102374260371918",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@4m_rei6193 @Acetaffyismymom ^^"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2124093424148324362",
+        "created_at": "2026-11-21T11:35:45.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124104476340736326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1999038324250648576",
+              "start": 0,
+              "username": "4m_rei6193"
+            },
+            {
+              "end": 28,
+              "id": "2090037143972593664",
+              "start": 12,
+              "username": "Acetaffyismymom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124104476340736326",
+        "in_reply_to_user_id": "1999038324250648576",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124102374260371918",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4m_rei6193 @Acetaffyismymom ^^"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1999038324250648576",
+        "conversation_id": "2124093424148324362",
+        "created_at": "2026-11-21T11:27:24.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:27:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124102374260371918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            },
+            {
+              "end": 24,
+              "id": "2090037143972593664",
+              "start": 8,
+              "username": "Acetaffyismymom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124102374260371918",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124093424148324362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 @Acetaffyismymom 44"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2124104476340736326",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 130,
+          "like_count": 1027,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 391
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T08:47:47.000Z",
+        "description": "账号名是乱取的，可以叫我小海\n05♀｜中焦重抑｜ODer｜少量自伤\n努力扮演健人中｜还有一年在帝都｜各种裙子爱好者｜友跨｜同类互fo大欢迎",
+        "id": "1999038324250648576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124102374260371918",
+        "name": "rei_4m",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999038324250648576/1795231399",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999039391340388353/DiSuigYn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 27,
+          "like_count": 78,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 73
+        },
+        "url": "",
+        "username": "4m_rei6193",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T11:29:21.000Z",
+        "description": "窝是一个正常人中的少数人，少数人中的正常人，窝只反對一些立場錯誤的極端羣體，對大部分人都友好，此號多發些碎碎念，可能很多負能量，但我希望一切都變好，祝大家都能生活順利喵\n你永远都是男孩子\n一代已隕落:@Acetaffyismydad",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 100,
+                "username": "Acetaffyismydad"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/acetaffyismydad",
+                "end": 23,
+                "expanded_url": "https://ngl.link/acetaffyismydad",
+                "start": 0,
+                "url": "https://t.co/szTYSvKGYp"
+              }
+            ]
+          }
+        },
+        "id": "2090037143972593664",
+        "is_identity_verified": false,
+        "location": "永雛塔菲生產基地",
+        "most_recent_tweet_id": "2124102713646751868",
+        "name": "塔菲是我疊",
+        "pinned_tweet_id": "2110856098974732313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090037143972593664/1787139514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119406448996491265/Vk_xAKaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1262,
+          "following_count": 1294,
+          "like_count": 6588,
+          "listed_count": 1,
+          "media_count": 234,
+          "tweet_count": 2955
+        },
+        "url": "https://t.co/szTYSvKGYp",
+        "username": "Acetaffyismymom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

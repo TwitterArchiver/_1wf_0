@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122242685679570993",
+    "created_at": "2026-11-16T08:17:40.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T09:17:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122242685679570993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1721071098882842624",
+          "start": 3,
+          "username": "CSixta49930"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122242685679570993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118883219764658582",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CSixta49930: 这个小软软又双叒叕重生了…\nip上海快来找我丸呀！想你想你…💗\n我很乖 也很粘人 想要有人陪我说很多很多话(˶&gt;ㅅ&lt;˶)..💬不想一个人孤零零的\n想赚好多好多的钱买一柜子的女儿服和小裙子 穿着跟你约会🍝\n语音验证免费 视频验证不露脸20🥕露脸3…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2118883208058339328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfJDSjbgAAhABa.jpg",
+        "width": 1280
+      },
+      {
+        "height": 650,
+        "media_key": "3_2118883208062525440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfJDSkbYAAu5w3.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122242685679570993",
+        "created_at": "2026-11-16T08:17:40.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T09:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122242685679570993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721071098882842624",
+              "start": 3,
+              "username": "CSixta49930"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122242685679570993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118883219764658582",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CSixta49930: 这个小软软又双叒叕重生了…\nip上海快来找我丸呀！想你想你…💗\n我很乖 也很粘人 想要有人陪我说很多很多话(˶&gt;ㅅ&lt;˶)..💬不想一个人孤零零的\n想赚好多好多的钱买一柜子的女儿服和小裙子 穿着跟你约会🍝\n语音验证免费 视频验证不露脸20🥕露脸3…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118883208058339328",
+            "3_2118883208062525440"
+          ]
+        },
+        "author_id": "1721071098882842624",
+        "conversation_id": "2118883219764658582",
+        "created_at": "2026-11-07T01:48:21.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T02:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118883219764658582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xKvHTD34Vw",
+              "end": 168,
+              "expanded_url": "https://x.com/CSixta49930/status/2118883219764658582/photo/1",
+              "media_key": "3_2118883208058339328",
+              "start": 145,
+              "url": "https://t.co/xKvHTD34Vw"
+            },
+            {
+              "display_url": "pic.x.com/xKvHTD34Vw",
+              "end": 168,
+              "expanded_url": "https://x.com/CSixta49930/status/2118883219764658582/photo/2",
+              "media_key": "3_2118883208062525440",
+              "start": 145,
+              "url": "https://t.co/xKvHTD34Vw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118883219764658582",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118883208058339328"
+          },
+          {
+            "media_key": "3_2118883208062525440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3726,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "这个小软软又双叒叕重生了…\nip上海快来找我丸呀！想你想你…💗\n我很乖 也很粘人 想要有人陪我说很多很多话(˶&gt;ㅅ&lt;˶)..💬不想一个人孤零零的\n想赚好多好多的钱买一柜子的女儿服和小裙子 穿着跟你约会🍝\n语音验证免费 视频验证不露脸20🥕露脸30🥕皮下男一辈子赚不到钱就这样。 https://t.co/xKvHTD34Vw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122242685679570993",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 111,
+          "like_count": 973,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 368
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-05T07:45:08.000Z",
+        "description": "人都是越爱越可爱的 谢谢你来爱我 我也爱你(´៸៸•ω•៸៸)♡！！",
+        "id": "1721071098882842624",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2122237593442238713",
+        "name": "软软软软",
+        "pinned_tweet_id": "2118883219764658582",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118883039262699520/MGh_wDoS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 159,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "CSixta49930",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

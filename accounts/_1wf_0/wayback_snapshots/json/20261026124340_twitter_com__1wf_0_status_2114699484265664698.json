@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114699461394116608"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2114699484265664698",
+    "created_at": "2026-10-26T12:43:40.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T13:43:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114699484265664698"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7OoH3SPMWd",
+          "end": 105,
+          "expanded_url": "https://x.com/_1wf_0/status/2114699484265664698/photo/1",
+          "media_key": "3_2114699461394116608",
+          "start": 82,
+          "url": "https://t.co/7OoH3SPMWd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114699484265664698",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114699461394116608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哎呦看到这人跟他妈吃了屎一样我操啥都不知道就在这里长篇大论😂😂假装自己是什么很有道德很有素质的人再看一下自己发出来的评论😂😂本质上来说也只是一个自以为是的公畜罢了 https://t.co/7OoH3SPMWd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1922,
+        "media_key": "3_2114699461394116608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjr9LsbMAAgPV8.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114699461394116608"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2114699484265664698",
+        "created_at": "2026-10-26T12:43:40.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:43:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114699484265664698"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7OoH3SPMWd",
+              "end": 105,
+              "expanded_url": "https://x.com/_1wf_0/status/2114699484265664698/photo/1",
+              "media_key": "3_2114699461394116608",
+              "start": 82,
+              "url": "https://t.co/7OoH3SPMWd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114699484265664698",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114699461394116608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哎呦看到这人跟他妈吃了屎一样我操啥都不知道就在这里长篇大论😂😂假装自己是什么很有道德很有素质的人再看一下自己发出来的评论😂😂本质上来说也只是一个自以为是的公畜罢了 https://t.co/7OoH3SPMWd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2114699484265664698",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 112,
+          "like_count": 864,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 391
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

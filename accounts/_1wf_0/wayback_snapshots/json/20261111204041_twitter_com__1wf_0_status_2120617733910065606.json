@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2120617733910065606",
+    "created_at": "2026-11-11T20:40:41.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T21:40:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120617733910065606"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/merlyn_void/st…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/merlyn_void/status/2120431966088769720",
+          "start": 2,
+          "url": "https://t.co/RQhIk3Nuk2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120617733910065606",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120431966088769720",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "唉 https://t.co/RQhIk3Nuk2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "16_2120431897927131136",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HW1Jk55aoAAwRcQ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HW1Jk55aoAAwRcQ.mp4"
+          }
+        ],
+        "width": 170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2120617733910065606",
+        "created_at": "2026-11-11T20:40:41.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T21:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120617733910065606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/merlyn_void/st…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/merlyn_void/status/2120431966088769720",
+              "start": 2,
+              "url": "https://t.co/RQhIk3Nuk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120617733910065606",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120431966088769720",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "唉 https://t.co/RQhIk3Nuk2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120431897927131136"
+          ]
+        },
+        "author_id": "1432351612182229001",
+        "conversation_id": "2120431966088769720",
+        "created_at": "2026-11-11T08:22:31.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:22:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120431966088769720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/omuos2S9x8",
+              "end": 48,
+              "expanded_url": "https://x.com/Merlyn_Void/status/2120431966088769720/photo/1",
+              "media_key": "16_2120431897927131136",
+              "start": 25,
+              "url": "https://t.co/omuos2S9x8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120431966088769720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2120431897927131136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 32471,
+          "like_count": 302,
+          "quote_count": 7,
+          "reply_count": 9,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "每次看到我喜欢的人和共友亲密互动而对我比较冷落： https://t.co/omuos2S9x8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2120617733910065606",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 107,
+          "like_count": 941,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 419
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-30T14:37:00.000Z",
+        "description": "Queer，顺直勿扰。\n喜欢的动物是信天翁\n@Merlyn27781069",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 22,
+                "username": "Merlyn27781069"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/merlyn95513",
+                "end": 23,
+                "expanded_url": "https://ngl.link/merlyn95513",
+                "start": 0,
+                "url": "https://t.co/awjtFHpyMY"
+              }
+            ]
+          }
+        },
+        "id": "1432351612182229001",
+        "is_identity_verified": false,
+        "location": "🚪520/1314",
+        "most_recent_tweet_id": "2120514934421492191",
+        "name": "黄徵灏",
+        "pinned_tweet_id": "2049105797842665732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432351612182229001/1793891402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002420892949983232/XXFwiCyy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25984,
+          "following_count": 294,
+          "like_count": 18728,
+          "listed_count": 49,
+          "media_count": 350,
+          "tweet_count": 6071
+        },
+        "url": "https://t.co/awjtFHpyMY",
+        "username": "Merlyn_Void",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2112852843082531137",
+    "created_at": "2026-10-21T10:25:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:25:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112852843082531137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1822167103673143296",
+          "start": 3,
+          "username": "zau743598828677"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112852843082531137",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112576604513911146",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zau743598828677: 突然意识到了一些事情，真正可持续的亲密关系从来不是无条件的曲委自己，而且双方都知道对方需要什么，互相给予对方需要的情感，表达自己的情感需要并不羞耻或有害，反而一昧的委屈自己，让对方感到被照顾，和希望自己的需求可以被对方猜出来才是有害的，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2112852843082531137",
+        "created_at": "2026-10-21T10:25:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112852843082531137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1822167103673143296",
+              "start": 3,
+              "username": "zau743598828677"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112852843082531137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112576604513911146",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zau743598828677: 突然意识到了一些事情，真正可持续的亲密关系从来不是无条件的曲委自己，而且双方都知道对方需要什么，互相给予对方需要的情感，表达自己的情感需要并不羞耻或有害，反而一昧的委屈自己，让对方感到被照顾，和希望自己的需求可以被对方猜出来才是有害的，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822167103673143296",
+        "conversation_id": "2112576604513911146",
+        "created_at": "2026-10-20T16:08:06.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112576604513911146"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112576604513911146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 661,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "突然意识到了一些事情，真正可持续的亲密关系从来不是无条件的曲委自己，而且双方都知道对方需要什么，互相给予对方需要的情感，表达自己的情感需要并不羞耻或有害，反而一昧的委屈自己，让对方感到被照顾，和希望自己的需求可以被对方猜出来才是有害的，双方都需要坦诚的说出来，才没有相处的压力"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2112852843082531137",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 103,
+          "like_count": 794,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 382
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T07:04:52.000Z",
+        "description": "GLaDOS",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/gladoslove?igs…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/gladoslove?igsh=OXdrOGJ0dzViaGE1",
+                "start": 0,
+                "url": "https://t.co/at0RBxE0ea"
+              }
+            ]
+          }
+        },
+        "id": "1822167103673143296",
+        "is_identity_verified": false,
+        "location": "河南郑州",
+        "most_recent_tweet_id": "2112846074130137242",
+        "name": "ͣͯͤ͒͂̀̋̆͗͒̈́̄̈#̢̛ͥ̀̽̽ͨ̌̓͆̇̀̽ͦͨ",
+        "pinned_tweet_id": "2112252008099176549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822167103673143296/1784163150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092810884716617728/Dwh5IXro_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 414,
+          "like_count": 5175,
+          "listed_count": 0,
+          "media_count": 220,
+          "tweet_count": 3648
+        },
+        "url": "https://t.co/at0RBxE0ea",
+        "username": "zau743598828677",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

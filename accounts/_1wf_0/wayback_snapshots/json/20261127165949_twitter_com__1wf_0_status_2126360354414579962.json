@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2126338262109454564",
+    "created_at": "2026-11-27T16:59:49.000Z",
+    "display_text_range": [
+      12,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:59:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126360354414579962"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1932018130731311105",
+          "start": 0,
+          "username": "IkTio85598"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126360354414579962",
+    "in_reply_to_user_id": "1932018130731311105",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126338262109454564",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IkTio85598 上学不过焦虑和迷茫比以前休学的时候多得多"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2126338262109454564",
+        "created_at": "2026-11-27T16:59:49.000Z",
+        "display_text_range": [
+          12,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:59:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126360354414579962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1932018130731311105",
+              "start": 0,
+              "username": "IkTio85598"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126360354414579962",
+        "in_reply_to_user_id": "1932018130731311105",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126338262109454564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IkTio85598 上学不过焦虑和迷茫比以前休学的时候多得多"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932018130731311105",
+        "conversation_id": "2126338262109454564",
+        "created_at": "2026-11-27T15:32:01.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:32:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126338262109454564"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126338262109454564",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 133,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家平常都在做什么呢？上学或者工作或者在家里蹲？只是高中毕业就没有再继续升学的在做什么呢，会感到焦虑或者迷茫吗？我总是在思考这些呢然后把自己搞得一团糟&gt;&lt;"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2126360354414579962",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 151,
+          "like_count": 1080,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 316
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pr80137",
+                "end": 23,
+                "expanded_url": "https://t.me/pr80137",
+                "start": 0,
+                "url": "https://t.co/0CNCNidqtI"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "location": "加入我的频道",
+        "most_recent_tweet_id": "2126354818025591260",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 95,
+          "like_count": 1940,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 933
+        },
+        "url": "https://t.co/0CNCNidqtI",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

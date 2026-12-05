@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122986448244846593"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122999932655460640",
+    "created_at": "2026-11-18T10:26:42.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:33:14.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122986480608190620",
+      "2122999932655460640"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9MszM4LQzH",
+          "end": 35,
+          "expanded_url": "https://x.com/_1wf_0/status/2122999932655460640/video/1",
+          "media_key": "13_2122986448244846593",
+          "start": 12,
+          "url": "https://t.co/9MszM4LQzH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122999932655460640",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122986448244846593"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "斑点狗🐶好旧很旧的视频 https://t.co/9MszM4LQzH"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10660,
+        "height": 1356,
+        "media_key": "13_2122986448244846593",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122986448244846593/img/KHdJKgWR-iMhgD8j.jpg",
+        "public_metrics": {
+          "view_count": 17
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122986448244846593/vid/avc1/1080x1356/2UWICcu3z0lSxCVh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122986448244846593/vid/avc1/480x602/yCQLcG11kXazWavX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122986448244846593/pl/JlnH23og1ikqyM30.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122986448244846593/vid/avc1/320x400/KthbXBp5Mq25AxLM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122986448244846593/vid/avc1/720x904/KP6kKTsHQ74TwBVi.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122986448244846593"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122986480608190620",
+        "created_at": "2026-11-18T09:33:14.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:33:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122986480608190620",
+          "2122999932655460640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eoSnPdN9GT",
+              "end": 28,
+              "expanded_url": "https://x.com/_1wf_0/status/2122986480608190620/video/1",
+              "media_key": "13_2122986448244846593",
+              "start": 5,
+              "url": "https://t.co/eoSnPdN9GT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122986480608190620",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122986448244846593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "斑点狗🐶 https://t.co/eoSnPdN9GT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122986448244846593"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122999932655460640",
+        "created_at": "2026-11-18T10:26:42.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:33:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122986480608190620",
+          "2122999932655460640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9MszM4LQzH",
+              "end": 35,
+              "expanded_url": "https://x.com/_1wf_0/status/2122999932655460640/video/1",
+              "media_key": "13_2122986448244846593",
+              "start": 12,
+              "url": "https://t.co/9MszM4LQzH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122999932655460640",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122986448244846593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "斑点狗🐶好旧很旧的视频 https://t.co/9MszM4LQzH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122999932655460640",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242,
+          "following_count": 111,
+          "like_count": 988,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 351
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

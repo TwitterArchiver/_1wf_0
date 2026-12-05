@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2126139320952308050",
+    "created_at": "2026-11-27T15:05:53.000Z",
+    "display_text_range": [
+      12,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:05:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126331685826707791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1932018130731311105",
+          "start": 0,
+          "username": "IkTio85598"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126331685826707791",
+    "in_reply_to_user_id": "1932018130731311105",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126139320952308050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IkTio85598 很惡毒的說感覺把阿富汗人炸死都比現在這樣活著好…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2126139320952308050",
+        "created_at": "2026-11-27T15:05:53.000Z",
+        "display_text_range": [
+          12,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:05:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126331685826707791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1932018130731311105",
+              "start": 0,
+              "username": "IkTio85598"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126331685826707791",
+        "in_reply_to_user_id": "1932018130731311105",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126139320952308050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IkTio85598 很惡毒的說感覺把阿富汗人炸死都比現在這樣活著好…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932018130731311105",
+        "conversation_id": "2126139320952308050",
+        "created_at": "2026-11-27T02:21:30.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:21:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126139320952308050"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126139320952308050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 322,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "心情就是想用一颗核弹把那片土地和文化一起炸没，谁的好能不能去攻打阿富汗把那里都人解救出来啊，这个国家的人生活太痛苦了。🥲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2126331685826707791",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 150,
+          "like_count": 1076,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pr80137",
+                "end": 23,
+                "expanded_url": "https://t.me/pr80137",
+                "start": 0,
+                "url": "https://t.co/0CNCNidqtI"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "location": "加入我的频道",
+        "most_recent_tweet_id": "2126321171709014397",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 95,
+          "like_count": 1927,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 925
+        },
+        "url": "https://t.co/0CNCNidqtI",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2110199376144740862",
+    "created_at": "2026-10-14T04:34:55.000Z",
+    "display_text_range": [
+      11,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T05:34:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110227829636100137"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2099834767239962624",
+          "start": 0,
+          "username": "RenjiH_Ch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110227829636100137",
+    "in_reply_to_user_id": "2099834767239962624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110218982104138017",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RenjiH_Ch 謝謝你你你你你你你你呀💞💞"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2110218968774397952",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUkA-MAW0AATLsQ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUkA-MAW0AATLsQ.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T04:34:55.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:34:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110227829636100137"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2099834767239962624",
+              "start": 0,
+              "username": "RenjiH_Ch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110227829636100137",
+        "in_reply_to_user_id": "2099834767239962624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110218982104138017",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RenjiH_Ch 謝謝你你你你你你你你呀💞💞"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2110218968774397952"
+          ]
+        },
+        "author_id": "2099834767239962624",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T03:59:45.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110218982104138017"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vQEVjNCAp2",
+              "end": 40,
+              "expanded_url": "https://x.com/RenjiH_Ch/status/2110218982104138017/photo/1",
+              "media_key": "16_2110218968774397952",
+              "start": 17,
+              "url": "https://t.co/vQEVjNCAp2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110218982104138017",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2110218968774397952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110199376144740862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 生日快快快快快乐 https://t.co/vQEVjNCAp2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2110227829636100137",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 105,
+          "like_count": 755,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T12:17:55.000Z",
+        "description": "日常垢\nEN / JP / CN / KR 🆗\n接続先：蓮.exe",
+        "id": "2099834767239962624",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2110221899548778784",
+        "name": "蓮.exe👾",
+        "pinned_tweet_id": "2104955855946838257",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099834767239962624/1791693652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108275737304223744/HBzs_DqS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 28,
+          "like_count": 2260,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 288
+        },
+        "url": "",
+        "username": "RenjiH_Ch",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

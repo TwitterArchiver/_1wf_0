@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122933799365628301",
+    "created_at": "2026-11-18T06:03:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:03:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122933799365628301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2114168053407608832",
+          "start": 3,
+          "username": "czz1w1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122933799365628301",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121742225185059317",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @czz1w1: 你好我是橙子汁163/86斤北京东城区\n 可全国飞/可验证 \n胃病缠身负债累累 求好心人救救我吧\n可以互转 谢谢禁口嗨 \n这条帖子➕关注 点赞 转发 所有帖子 评论666抽1*免费线下非绿 2*福利视频2个  2* 25🧧 12月15号开 中奖的 私信注…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13850,
+        "height": 1280,
+        "media_key": "13_2121742192259788800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121742192259788800/img/X-Fn1_2RkuNGMqHz.jpg",
+        "public_metrics": {
+          "view_count": 3257
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121742192259788800/vid/avc1/320x568/iCvKXoEU2wfZIz9d.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121742192259788800/vid/avc1/480x852/-40hT7WLnbjYMLxu.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121742192259788800/vid/avc1/720x1280/MiGz9rrK4VmXB32L.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121742192259788800/pl/7_Izr3Tom1YwU3wD.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1786,
+        "media_key": "3_2121742192238800896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXHxSElaMAAR9Zk.jpg",
+        "width": 1194
+      },
+      {
+        "height": 1537,
+        "media_key": "3_2121742192238813184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXHxSElaYAA61qo.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1668,
+        "media_key": "3_2121742192243093504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXHxSEmbsAAcHMa.jpg",
+        "width": 1183
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122933799365628301",
+        "created_at": "2026-11-18T06:03:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:03:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122933799365628301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2114168053407608832",
+              "start": 3,
+              "username": "czz1w1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122933799365628301",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121742225185059317",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @czz1w1: 你好我是橙子汁163/86斤北京东城区\n 可全国飞/可验证 \n胃病缠身负债累累 求好心人救救我吧\n可以互转 谢谢禁口嗨 \n这条帖子➕关注 点赞 转发 所有帖子 评论666抽1*免费线下非绿 2*福利视频2个  2* 25🧧 12月15号开 中奖的 私信注…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121742192259788800",
+            "3_2121742192238800896",
+            "3_2121742192238813184",
+            "3_2121742192243093504"
+          ]
+        },
+        "author_id": "2114168053407608832",
+        "conversation_id": "2121742225185059317",
+        "created_at": "2026-11-14T23:09:01.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T00:09:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121742225185059317"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "北京"
+            },
+            {
+              "end": 138,
+              "start": 135,
+              "tag": "线下"
+            },
+            {
+              "end": 142,
+              "start": 139,
+              "tag": "门槛"
+            },
+            {
+              "end": 145,
+              "start": 143,
+              "tag": "m"
+            },
+            {
+              "end": 149,
+              "start": 146,
+              "tag": "非绿"
+            },
+            {
+              "end": 153,
+              "start": 150,
+              "tag": "反差"
+            },
+            {
+              "end": 157,
+              "start": 154,
+              "tag": "站街"
+            },
+            {
+              "end": 163,
+              "start": 158,
+              "tag": "电子女友"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VFR7wPR47z",
+              "end": 187,
+              "expanded_url": "https://x.com/czz1w1/status/2121742225185059317/video/1",
+              "media_key": "13_2121742192259788800",
+              "start": 164,
+              "url": "https://t.co/VFR7wPR47z"
+            },
+            {
+              "display_url": "pic.x.com/VFR7wPR47z",
+              "end": 187,
+              "expanded_url": "https://x.com/czz1w1/status/2121742225185059317/photo/2",
+              "media_key": "3_2121742192238800896",
+              "start": 164,
+              "url": "https://t.co/VFR7wPR47z"
+            },
+            {
+              "display_url": "pic.x.com/VFR7wPR47z",
+              "end": 187,
+              "expanded_url": "https://x.com/czz1w1/status/2121742225185059317/photo/3",
+              "media_key": "3_2121742192238813184",
+              "start": 164,
+              "url": "https://t.co/VFR7wPR47z"
+            },
+            {
+              "display_url": "pic.x.com/VFR7wPR47z",
+              "end": 187,
+              "expanded_url": "https://x.com/czz1w1/status/2121742225185059317/photo/4",
+              "media_key": "3_2121742192243093504",
+              "start": 164,
+              "url": "https://t.co/VFR7wPR47z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121742225185059317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121742192259788800"
+          },
+          {
+            "media_key": "3_2121742192238800896"
+          },
+          {
+            "media_key": "3_2121742192238813184"
+          },
+          {
+            "media_key": "3_2121742192243093504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 6936,
+          "like_count": 68,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "你好我是橙子汁163/86斤北京东城区\n 可全国飞/可验证 \n胃病缠身负债累累 求好心人救救我吧\n可以互转 谢谢禁口嗨 \n这条帖子➕关注 点赞 转发 所有帖子 评论666抽1*免费线下非绿 2*福利视频2个  2* 25🧧 12月15号开 中奖的 私信注意查收 #北京 #线下 #门槛 #m #非绿 #反差 #站街 #电子女友 https://t.co/VFR7wPR47z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122933799365628301",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 110,
+          "like_count": 985,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 361
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T01:33:18.000Z",
+        "description": "之前号被制裁了@chenzi_66 前世2000fo 可口令 赞赏码 可以验证 北京\n我的备用号@czzxiaohao\n防炸三天后取消转 可重新转",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "chenzi_66"
+              },
+              {
+                "end": 59,
+                "start": 48,
+                "username": "czzxiaohao"
+              }
+            ]
+          }
+        },
+        "id": "2114168053407608832",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2122928582016311753",
+        "name": "橙子",
+        "pinned_tweet_id": "2121742225185059317",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114528633645854720/VJ8DV1cI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 622,
+          "following_count": 1,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 162
+        },
+        "url": "",
+        "username": "czz1w1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

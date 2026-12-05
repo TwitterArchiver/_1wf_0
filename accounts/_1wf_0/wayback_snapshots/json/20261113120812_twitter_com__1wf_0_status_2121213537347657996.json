@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2121213537347657996",
+    "created_at": "2026-11-13T12:08:12.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T13:08:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121213537347657996"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1755425956263505920",
+          "start": 3,
+          "username": "Jennnnchill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121213537347657996",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121172526718230901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jennnnchill: 我在寻找心善门槛哥姐，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n门槛无上限，多收乐意…&gt;_&lt;…\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕💕…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12475,
+        "height": 1280,
+        "media_key": "13_2121172496514985984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121172496514985984/img/8dEuCXU5g-92GNN7.jpg",
+        "public_metrics": {
+          "view_count": 40
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121172496514985984/vid/avc1/320x568/Xj7I8-yLKACs0beg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121172496514985984/vid/avc1/480x852/901hhQoxjBDwJDqU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121172496514985984/vid/avc1/720x1280/YIzCfUvU2IRAc-Ld.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121172496514985984/pl/SVjTDsbkwJjPjtur.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121172496443715584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_rJaXbMAA7KfH.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121172496494071810",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_rJajbkAIOroO.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2121172496460419072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_rJabaEAABviB.jpg",
+        "width": 720
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121172496531755008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_rJasakAALlJ9.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121172496477224961",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_rJafagAEeIYs.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2121213537347657996",
+        "created_at": "2026-11-13T12:08:12.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:08:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121213537347657996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1755425956263505920",
+              "start": 3,
+              "username": "Jennnnchill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121213537347657996",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121172526718230901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jennnnchill: 我在寻找心善门槛哥姐，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n门槛无上限，多收乐意…&gt;_&lt;…\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕💕…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121172496514985984",
+            "3_2121172496443715584",
+            "3_2121172496494071810",
+            "3_2121172496460419072",
+            "3_2121172496531755008",
+            "3_2121172496477224961"
+          ]
+        },
+        "author_id": "1755425956263505920",
+        "conversation_id": "2121172526718230901",
+        "created_at": "2026-11-13T09:25:14.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:25:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121172526718230901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/video/1",
+              "media_key": "13_2121172496514985984",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            },
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/photo/2",
+              "media_key": "3_2121172496443715584",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            },
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/photo/3",
+              "media_key": "3_2121172496494071810",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            },
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/photo/4",
+              "media_key": "3_2121172496460419072",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            },
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/photo/5",
+              "media_key": "3_2121172496531755008",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            },
+            {
+              "display_url": "pic.x.com/F4ll7KxOnQ",
+              "end": 174,
+              "expanded_url": "https://x.com/Jennnnchill/status/2121172526718230901/photo/6",
+              "media_key": "3_2121172496477224961",
+              "start": 151,
+              "url": "https://t.co/F4ll7KxOnQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121172526718230901",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121172496514985984"
+          },
+          {
+            "media_key": "3_2121172496443715584"
+          },
+          {
+            "media_key": "3_2121172496494071810"
+          },
+          {
+            "media_key": "3_2121172496460419072"
+          },
+          {
+            "media_key": "3_2121172496531755008"
+          },
+          {
+            "media_key": "3_2121172496477224961"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 133,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我在寻找心善门槛哥姐，我是个穷学生\n52互fo有微信开放朋友圈不聊天\n152聊天➕每天报备你是我重要的人🩷\n200纯绿定制视频，我爱你一辈子\n门槛无上限，多收乐意…&gt;_&lt;…\n女孩子可以直接私信找我互fo\n互转私信我爱你❤️👯‍♀️👯‍♀️💕💕\nip广州看机会接线下   ；  视频鉴定20 https://t.co/F4ll7KxOnQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2121213537347657996",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 114,
+          "like_count": 954,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-08T02:59:13.000Z",
+        "description": "#🚪52  152  200",
+        "id": "1755425956263505920",
+        "is_identity_verified": false,
+        "location": "Hongkong",
+        "most_recent_tweet_id": "2121212670569512992",
+        "name": "pwbppp",
+        "pinned_tweet_id": "2121172526718230901",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1755425956263505920/1745586235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1891441380893081600/pqIt67E4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 400,
+          "following_count": 280,
+          "like_count": 13193,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 607
+        },
+        "url": "",
+        "username": "Jennnnchill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

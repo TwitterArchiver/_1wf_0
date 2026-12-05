@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122700155631833122",
+    "created_at": "2026-11-18T12:38:34.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T13:38:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123033118999535993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2122333841172180992",
+          "start": 0,
+          "username": "Miller9974"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123033118999535993",
+    "in_reply_to_user_id": "2122333841172180992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122700155631833122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Miller9974 别管了就是一群脑残"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122700155631833122",
+        "created_at": "2026-11-18T12:38:34.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123033118999535993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2122333841172180992",
+              "start": 0,
+              "username": "Miller9974"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123033118999535993",
+        "in_reply_to_user_id": "2122333841172180992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122700155631833122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Miller9974 别管了就是一群脑残"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122333841172180992",
+        "conversation_id": "2122700155631833122",
+        "created_at": "2026-11-17T14:35:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:35:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122700155631833122"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122700155631833122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 31099,
+          "like_count": 134,
+          "quote_count": 0,
+          "reply_count": 52,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不是为什么要骂我啊 我做错什么了么 \n我上一天学已经很累了 想玩个社交软件 又没钓鱼也没干啥 我发个自己照片也不可以啊 只是发个照片就要被这样攻击 我不知道还能咋么办 我也不敢想象那些大博主受到的攻击有多少 我真的求善待 各位高抬贵手 不要骂我了谢谢你们 祝你们生活如意 天天开心"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2123033118999535993",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 111,
+          "like_count": 989,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 352
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-16T14:21:24.000Z",
+        "description": "",
+        "id": "2122333841172180992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123030321914613983",
+        "name": "Maxey",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122333841172180992/1794842508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122643729635020800/BHRqbhAb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 26,
+          "like_count": 170,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "Miller9974",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

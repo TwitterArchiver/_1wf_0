@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2127073769311310016",
+    "created_at": "2026-11-29T16:14:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:14:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127073769311310016"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 118,
+          "start": 115,
+          "tag": "门槛"
+        },
+        {
+          "end": 124,
+          "start": 119,
+          "tag": "电子女友"
+        },
+        {
+          "end": 129,
+          "start": 125,
+          "tag": "爸爸活"
+        },
+        {
+          "end": 133,
+          "start": 130,
+          "tag": "金主"
+        },
+        {
+          "end": 137,
+          "start": 134,
+          "tag": "线下"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1644076467637170177",
+          "start": 3,
+          "username": "Debora056780487"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127073769311310016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126905968525218276",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Debora056780487: 来喽来喽，依依新置顶🔝\n08年 162cm 52kg\n三百六十度全方面服务，粘人小🐶\n被迫辍学下🌊还米，具体看p3哦\n喜欢交友可以互fo，欢迎妹宝互转！\n多了不说了，了解的话💌我不收米的\n#门槛 #电子女友 #爸爸活 #金主 #线下 h…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1559,
+        "media_key": "3_2126905915937099776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRJqWYbkAA6rhm.jpg",
+        "width": 1178
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126905915932905472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRJqWXbkAARqJl.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1601,
+        "media_key": "3_2126905915928637441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRJqWWacAEmoQX.jpg",
+        "width": 1179
+      },
+      {
+        "duration_ms": 16973,
+        "height": 986,
+        "media_key": "13_2126905915974803456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126905915974803456/img/P0xQUNP-PBJ_18Vh.jpg",
+        "public_metrics": {
+          "view_count": 257
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126905915974803456/vid/avc1/700x360/fg3b_FUMWRlttMpC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126905915974803456/pl/NNffQukvG-xd7Rc5.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126905915974803456/vid/avc1/524x270/kBTX_sk1NrFgAEnq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126905915974803456/vid/avc1/1402x720/AyDwEU5mxua1z7PU.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126905915974803456/vid/avc1/1920x986/wDeeFWoONFcno3wB.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2127073769311310016",
+        "created_at": "2026-11-29T16:14:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:14:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127073769311310016"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 118,
+              "start": 115,
+              "tag": "门槛"
+            },
+            {
+              "end": 124,
+              "start": 119,
+              "tag": "电子女友"
+            },
+            {
+              "end": 129,
+              "start": 125,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 133,
+              "start": 130,
+              "tag": "金主"
+            },
+            {
+              "end": 137,
+              "start": 134,
+              "tag": "线下"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1644076467637170177",
+              "start": 3,
+              "username": "Debora056780487"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127073769311310016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126905968525218276",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Debora056780487: 来喽来喽，依依新置顶🔝\n08年 162cm 52kg\n三百六十度全方面服务，粘人小🐶\n被迫辍学下🌊还米，具体看p3哦\n喜欢交友可以互fo，欢迎妹宝互转！\n多了不说了，了解的话💌我不收米的\n#门槛 #电子女友 #爸爸活 #金主 #线下 h…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126905915937099776",
+            "3_2126905915932905472",
+            "3_2126905915928637441",
+            "13_2126905915974803456"
+          ]
+        },
+        "author_id": "1644076467637170177",
+        "conversation_id": "2126905968525218276",
+        "created_at": "2026-11-29T05:07:53.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:07:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126905968525218276"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 97,
+              "start": 94,
+              "tag": "门槛"
+            },
+            {
+              "end": 103,
+              "start": 98,
+              "tag": "电子女友"
+            },
+            {
+              "end": 108,
+              "start": 104,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 112,
+              "start": 109,
+              "tag": "金主"
+            },
+            {
+              "end": 116,
+              "start": 113,
+              "tag": "线下"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JmiR6KLrmC",
+              "end": 140,
+              "expanded_url": "https://x.com/Debora056780487/status/2126905968525218276/video/1",
+              "media_key": "3_2126905915937099776",
+              "start": 117,
+              "url": "https://t.co/JmiR6KLrmC"
+            },
+            {
+              "display_url": "pic.x.com/JmiR6KLrmC",
+              "end": 140,
+              "expanded_url": "https://x.com/Debora056780487/status/2126905968525218276/photo/2",
+              "media_key": "3_2126905915932905472",
+              "start": 117,
+              "url": "https://t.co/JmiR6KLrmC"
+            },
+            {
+              "display_url": "pic.x.com/JmiR6KLrmC",
+              "end": 140,
+              "expanded_url": "https://x.com/Debora056780487/status/2126905968525218276/photo/3",
+              "media_key": "3_2126905915928637441",
+              "start": 117,
+              "url": "https://t.co/JmiR6KLrmC"
+            },
+            {
+              "display_url": "pic.x.com/JmiR6KLrmC",
+              "end": 140,
+              "expanded_url": "https://x.com/Debora056780487/status/2126905968525218276/video/4",
+              "media_key": "13_2126905915974803456",
+              "start": 117,
+              "url": "https://t.co/JmiR6KLrmC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126905968525218276",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126905915937099776"
+          },
+          {
+            "media_key": "3_2126905915932905472"
+          },
+          {
+            "media_key": "3_2126905915928637441"
+          },
+          {
+            "media_key": "13_2126905915974803456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1701,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "来喽来喽，依依新置顶🔝\n08年 162cm 52kg\n三百六十度全方面服务，粘人小🐶\n被迫辍学下🌊还米，具体看p3哦\n喜欢交友可以互fo，欢迎妹宝互转！\n多了不说了，了解的话💌我不收米的\n#门槛 #电子女友 #爸爸活 #金主 #线下 https://t.co/JmiR6KLrmC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2127073769311310016",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 151,
+          "like_count": 1089,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 325
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-06T20:36:04.000Z",
+        "description": "随便问问题，喜欢就私我皮下男死全🏠",
+        "id": "1644076467637170177",
+        "is_identity_verified": false,
+        "location": "🚪",
+        "most_recent_tweet_id": "2127067968890954212",
+        "name": "依依困噜",
+        "pinned_tweet_id": "2126905968525218276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644076467637170177/1794662278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121593432972185600/E-y0ARNy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 54,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 118
+        },
+        "url": "",
+        "username": "Debora056780487",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

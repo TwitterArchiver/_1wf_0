@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124432472708640768"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2124432478484189282",
+    "created_at": "2026-11-22T09:19:07.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T10:19:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124432478484189282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 47,
+          "id": "1821050060903505920",
+          "start": 31,
+          "username": "ChenYijun040408"
+        },
+        {
+          "end": 65,
+          "id": "2090037143972593664",
+          "start": 49,
+          "username": "Acetaffyismymom"
+        },
+        {
+          "end": 80,
+          "id": "2092680299796905984",
+          "start": 67,
+          "username": "xiaozhi_0801"
+        },
+        {
+          "end": 95,
+          "id": "2076690400593502208",
+          "start": 82,
+          "username": "Unspoken2711"
+        },
+        {
+          "end": 105,
+          "id": "2081854166193057792",
+          "start": 97,
+          "username": "5_hny10"
+        },
+        {
+          "end": 117,
+          "id": "2116405765007368193",
+          "start": 107,
+          "username": "yiliikrop"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/t6RLfl6ZNQ",
+          "end": 141,
+          "expanded_url": "https://x.com/_1wf_0/status/2124432478484189282/photo/1",
+          "media_key": "3_2124432472708640768",
+          "start": 118,
+          "url": "https://t.co/t6RLfl6ZNQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124432478484189282",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124432472708640768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "來了呀呀 ^^\n給我發vx收款碼就好了！\n謝謝你們愛你們！！\n@ChenYijun040408 \n@Acetaffyismymom \n@xiaozhi_0801 \n@Unspoken2711 \n@5_hny10 \n@yiliikrop https://t.co/t6RLfl6ZNQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 846,
+        "media_key": "3_2124432472708640768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuAFAUacAAS_--.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124432472708640768"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2124432478484189282",
+        "created_at": "2026-11-22T09:19:07.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:19:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124432478484189282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 47,
+              "id": "1821050060903505920",
+              "start": 31,
+              "username": "ChenYijun040408"
+            },
+            {
+              "end": 65,
+              "id": "2090037143972593664",
+              "start": 49,
+              "username": "Acetaffyismymom"
+            },
+            {
+              "end": 80,
+              "id": "2092680299796905984",
+              "start": 67,
+              "username": "xiaozhi_0801"
+            },
+            {
+              "end": 95,
+              "id": "2076690400593502208",
+              "start": 82,
+              "username": "Unspoken2711"
+            },
+            {
+              "end": 105,
+              "id": "2081854166193057792",
+              "start": 97,
+              "username": "5_hny10"
+            },
+            {
+              "end": 117,
+              "id": "2116405765007368193",
+              "start": 107,
+              "username": "yiliikrop"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/t6RLfl6ZNQ",
+              "end": 141,
+              "expanded_url": "https://x.com/_1wf_0/status/2124432478484189282/photo/1",
+              "media_key": "3_2124432472708640768",
+              "start": 118,
+              "url": "https://t.co/t6RLfl6ZNQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124432478484189282",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124432472708640768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "來了呀呀 ^^\n給我發vx收款碼就好了！\n謝謝你們愛你們！！\n@ChenYijun040408 \n@Acetaffyismymom \n@xiaozhi_0801 \n@Unspoken2711 \n@5_hny10 \n@yiliikrop https://t.co/t6RLfl6ZNQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2124432478484189282",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 138,
+          "like_count": 1050,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 391
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T05:05:53.000Z",
+        "description": "可以叫我陈一珺\n丨oder丨自残丨友跨丨09丨高三生丨ip首都丨同类d我互fo呀丨直fo就是喜欢你呀丨目前尚未确诊任何心理疾病因为不被允许丨白天不常在线丨人生的意义就是酒精、尼古丁和阿片丨\n不太会聊天，但是我很喜欢你找我说话呀我会很开心的\n匿名私信快来玩⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cyjjj1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cyjjj1",
+                "start": 0,
+                "url": "https://t.co/Kp5lBSi4Ng"
+              }
+            ]
+          }
+        },
+        "id": "1821050060903505920",
+        "is_identity_verified": false,
+        "location": "波多黎各",
+        "most_recent_tweet_id": "2124415082990080485",
+        "name": "cyjjj",
+        "pinned_tweet_id": "2123995785528299549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821050060903505920/1794829774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122296185654251520/WKt_DeiG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 133,
+          "like_count": 3905,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 478
+        },
+        "url": "https://t.co/Kp5lBSi4Ng",
+        "username": "ChenYijun040408",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T11:29:21.000Z",
+        "description": "窝是一个正常人中的少数人，少数人中的正常人，窝只反對一些立場錯誤的極端羣體，對大部分人都友好，此號多發些碎碎念，可能很多負能量，但我希望一切都變好，祝大家都能生活順利喵\n你永远都是男孩子\n一代已隕落:@Acetaffyismydad",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 100,
+                "username": "Acetaffyismydad"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/acetaffyismydad",
+                "end": 23,
+                "expanded_url": "https://ngl.link/acetaffyismydad",
+                "start": 0,
+                "url": "https://t.co/szTYSvKGYp"
+              }
+            ]
+          }
+        },
+        "id": "2090037143972593664",
+        "is_identity_verified": false,
+        "location": "永雛塔菲生產基地",
+        "most_recent_tweet_id": "2124394261928165407",
+        "name": "塔菲是我疊",
+        "pinned_tweet_id": "2110856098974732313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090037143972593664/1787139514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119406448996491265/Vk_xAKaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1265,
+          "following_count": 1297,
+          "like_count": 6645,
+          "listed_count": 1,
+          "media_count": 238,
+          "tweet_count": 2982
+        },
+        "url": "https://t.co/szTYSvKGYp",
+        "username": "Acetaffyismymom",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2118900326619390261/nay35KP8ZI",
+                "start": 0,
+                "url": "https://t.co/kWIQFwPQMR"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "这是我的群组可以聊天➡️",
+        "most_recent_tweet_id": "2124410215248572753",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 301,
+          "like_count": 2514,
+          "listed_count": 1,
+          "media_count": 108,
+          "tweet_count": 1972
+        },
+        "url": "https://t.co/kWIQFwPQMR",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T15:29:53.000Z",
+        "description": "橹穆常相见    爱转抽奖的女子一枚",
+        "id": "2076690400593502208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124385765530702182",
+        "name": "颜 陈",
+        "pinned_tweet_id": "2109507070068433258",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076691116426997761/IY6_iuBe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 247,
+          "like_count": 911,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 1083
+        },
+        "url": "",
+        "username": "Unspoken2711",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T21:28:40.000Z",
+        "description": "互fo小窗查成分｜推文都是梦话想到啥说啥｜主人@safrerkv｜友跨｜友同",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "safrerkv"
+              }
+            ]
+          }
+        },
+        "id": "2081854166193057792",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2124197923638624418",
+        "name": "瞬雨",
+        "pinned_tweet_id": "2118391441252827402",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081854166193057792/1793380134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116214680708694016/nSO-Y2SJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 295,
+          "like_count": 907,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 522
+        },
+        "url": "",
+        "username": "5_hny10",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-31T05:44:45.000Z",
+        "description": "叫我伊伊理\n精神病🚬🔪💊",
+        "id": "2116405765007368193",
+        "is_identity_verified": false,
+        "location": "❤️🖤",
+        "most_recent_tweet_id": "2124424472589672770",
+        "name": "yilii",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116405765007368193/1795279600",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124180873235124224/0VNI03g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 82,
+          "like_count": 44,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 34
+        },
+        "url": "",
+        "username": "yiliikrop",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

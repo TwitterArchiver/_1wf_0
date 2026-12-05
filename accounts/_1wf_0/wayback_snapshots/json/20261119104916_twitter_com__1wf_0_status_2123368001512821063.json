@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122524499526758758",
+    "created_at": "2026-11-19T10:49:16.000Z",
+    "display_text_range": [
+      29,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:49:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123368001512821063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1902900401042755585",
+          "start": 0,
+          "username": "GiuaXx"
+        },
+        {
+          "end": 18,
+          "id": "2093894408685109248",
+          "start": 8,
+          "username": "Qiuuui7rj"
+        },
+        {
+          "end": 28,
+          "id": "2050930803119685632",
+          "start": 19,
+          "username": "Xuyy8xpa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123368001512821063",
+    "in_reply_to_user_id": "1902900401042755585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123323156937199803",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GiuaXx @Qiuuui7rj @Xuyy8xpa 急死了 我日本一年起碼去2次 我巴黎 英國都去過 美簽會辦不了 還有那句是他媽的歌詞😂別逗我笑了 你這種 窮逼賤貨 沒資格見我 應該是我說吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122524499526758758",
+        "created_at": "2026-11-19T10:49:16.000Z",
+        "display_text_range": [
+          29,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:49:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123368001512821063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1902900401042755585",
+              "start": 0,
+              "username": "GiuaXx"
+            },
+            {
+              "end": 18,
+              "id": "2093894408685109248",
+              "start": 8,
+              "username": "Qiuuui7rj"
+            },
+            {
+              "end": 28,
+              "id": "2050930803119685632",
+              "start": 19,
+              "username": "Xuyy8xpa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123368001512821063",
+        "in_reply_to_user_id": "1902900401042755585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123323156937199803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GiuaXx @Qiuuui7rj @Xuyy8xpa 急死了 我日本一年起碼去2次 我巴黎 英國都去過 美簽會辦不了 還有那句是他媽的歌詞😂別逗我笑了 你這種 窮逼賤貨 沒資格見我 應該是我說吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1902900401042755585",
+        "conversation_id": "2122524499526758758",
+        "created_at": "2026-11-19T07:51:04.000Z",
+        "display_text_range": [
+          29,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123323156937199803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            },
+            {
+              "end": 18,
+              "id": "2093894408685109248",
+              "start": 8,
+              "username": "Qiuuui7rj"
+            },
+            {
+              "end": 28,
+              "id": "2050930803119685632",
+              "start": 19,
+              "username": "Xuyy8xpa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123323156937199803",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123019464585494612",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 @Qiuuui7rj @Xuyy8xpa 不是中国人我发你妈逼中国人跳中国舞 推特这鸡巴软件发照几张片给你牛逼坏了婊子 去个日本战败国给你狂的 一次日本游一生日本情 美签办不下来的玩意 你连见我的资格都没有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2123368001512821063",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 113,
+          "like_count": 990,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 355
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-21T01:50:01.000Z",
+        "description": "不玩了 洗心革面好好做人！",
+        "id": "1902900401042755585",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123323156937199803",
+        "name": "peeps",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902900401042755585/1762737733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105103332565975042/owSdbMPC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 7,
+          "like_count": 128,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "GiuaXx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T02:52:20.000Z",
+        "description": "毕业我的你爹妈今晚七窍流血而亡",
+        "id": "2093894408685109248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123235203133141453",
+        "name": "你爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093894408685109248/1788235272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112402506420731904/vkb6Dp71_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 44,
+          "like_count": 704,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 188
+        },
+        "url": "",
+        "username": "Qiuuui7rj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-03T13:30:19.000Z",
+        "description": "",
+        "id": "2050930803119685632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123363043421962628",
+        "name": "Y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050930803119685632/1793193712",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050931458651627520/5D9huE77_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 684,
+          "following_count": 0,
+          "like_count": 7,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "Xuyy8xpa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

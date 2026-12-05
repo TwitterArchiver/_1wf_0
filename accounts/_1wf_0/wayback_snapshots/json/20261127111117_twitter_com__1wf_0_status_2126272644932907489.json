@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2126272644932907489",
+    "created_at": "2026-11-27T11:11:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:11:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126272644932907489"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2098820817748647936",
+          "start": 3,
+          "username": "404notfoundkiu3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/75hK59",
+          "end": 139,
+          "start": 120,
+          "url": "https://t.co/75hK59"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126272644932907489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126200243545067889",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @404notfoundkiu3: 自介✘﹏✘ 3.0\n叫我翹/QQ/sophia 12年🇭🇰生理心理女\n重鬱｜ptsd ｜od | 自傷 | 穿孔 | 壞習慣全沾\n🚪88純綠不線下\n請助我尋找前世互fo\n前世又炸了 求幫幫我轉牙😭 https://t.co/75hK59…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7866,
+        "height": 1280,
+        "media_key": "13_2126200206534574080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126200206534574080/img/Nl2J7yCDLvnPbAcI.jpg",
+        "public_metrics": {
+          "view_count": 1024
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206534574080/vid/avc1/320x568/y8L45UcnkZonU4v3.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206534574080/vid/avc1/480x852/zt5baU8BaochrhJ9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206534574080/vid/avc1/720x1280/PveVskcLpz3Oie3p.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126200206534574080/pl/Opo6-nyoPZacrvSs.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 8368,
+        "height": 1280,
+        "media_key": "13_2126200206501064704",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126200206501064704/img/bDY03bKxMTpnQSa5.jpg",
+        "public_metrics": {
+          "view_count": 500
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206501064704/vid/avc1/320x568/QJdqZye4TN6aWotx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206501064704/vid/avc1/480x852/06LMWK8n_2zC_uc3.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126200206501064704/vid/avc1/720x1280/RvW9DvZpktX6KYr7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126200206501064704/pl/qFLzhn--acf3mVeb.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1364,
+        "media_key": "3_2126200206475890689",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHH0pxbkAEhWwE.jpg",
+        "width": 865
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126200206484189184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHH0pzaMAADHEL.jpg",
+        "width": 1394
+      },
+      {
+        "height": 1239,
+        "media_key": "3_2126200206496772096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHH0p2aMAAySDH.jpg",
+        "width": 876
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2126272644932907489",
+        "created_at": "2026-11-27T11:11:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126272644932907489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2098820817748647936",
+              "start": 3,
+              "username": "404notfoundkiu3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/75hK59",
+              "end": 139,
+              "start": 120,
+              "url": "https://t.co/75hK59"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126272644932907489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126200243545067889",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @404notfoundkiu3: 自介✘﹏✘ 3.0\n叫我翹/QQ/sophia 12年🇭🇰生理心理女\n重鬱｜ptsd ｜od | 自傷 | 穿孔 | 壞習慣全沾\n🚪88純綠不線下\n請助我尋找前世互fo\n前世又炸了 求幫幫我轉牙😭 https://t.co/75hK59…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126200206534574080",
+            "13_2126200206501064704",
+            "3_2126200206475890689",
+            "3_2126200206484189184",
+            "3_2126200206496772096"
+          ]
+        },
+        "author_id": "2098820817748647936",
+        "conversation_id": "2126200243545067889",
+        "created_at": "2026-11-27T06:23:35.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:23:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126200243545067889"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/75hK597Usj",
+              "end": 122,
+              "expanded_url": "https://x.com/404notfoundkiu3/status/2126200243545067889/video/1",
+              "media_key": "13_2126200206534574080",
+              "start": 99,
+              "url": "https://t.co/75hK597Usj"
+            },
+            {
+              "display_url": "pic.x.com/75hK597Usj",
+              "end": 122,
+              "expanded_url": "https://x.com/404notfoundkiu3/status/2126200243545067889/video/2",
+              "media_key": "13_2126200206501064704",
+              "start": 99,
+              "url": "https://t.co/75hK597Usj"
+            },
+            {
+              "display_url": "pic.x.com/75hK597Usj",
+              "end": 122,
+              "expanded_url": "https://x.com/404notfoundkiu3/status/2126200243545067889/photo/3",
+              "media_key": "3_2126200206475890689",
+              "start": 99,
+              "url": "https://t.co/75hK597Usj"
+            },
+            {
+              "display_url": "pic.x.com/75hK597Usj",
+              "end": 122,
+              "expanded_url": "https://x.com/404notfoundkiu3/status/2126200243545067889/photo/4",
+              "media_key": "3_2126200206484189184",
+              "start": 99,
+              "url": "https://t.co/75hK597Usj"
+            },
+            {
+              "display_url": "pic.x.com/75hK597Usj",
+              "end": 122,
+              "expanded_url": "https://x.com/404notfoundkiu3/status/2126200243545067889/photo/5",
+              "media_key": "3_2126200206496772096",
+              "start": 99,
+              "url": "https://t.co/75hK597Usj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126200243545067889",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126200206534574080"
+          },
+          {
+            "media_key": "13_2126200206501064704"
+          },
+          {
+            "media_key": "3_2126200206475890689"
+          },
+          {
+            "media_key": "3_2126200206484189184"
+          },
+          {
+            "media_key": "3_2126200206496772096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3907,
+          "like_count": 73,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "自介✘﹏✘ 3.0\n叫我翹/QQ/sophia 12年🇭🇰生理心理女\n重鬱｜ptsd ｜od | 自傷 | 穿孔 | 壞習慣全沾\n🚪88純綠不線下\n請助我尋找前世互fo\n前世又炸了 求幫幫我轉牙😭 https://t.co/75hK597Usj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2126272644932907489",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 140,
+          "like_count": 1066,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 411
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:08:13.000Z",
+        "description": "前世@kiukiu4444 @404notfoundkiu 2Kfol\n🚪88純綠不線下\n╥﹏╥ 我會自己紋身🫗\n我看見每條街都在滲出血水",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "kiukiu4444"
+              },
+              {
+                "end": 29,
+                "start": 14,
+                "username": "404notfoundkiu"
+              }
+            ]
+          }
+        },
+        "id": "2098820817748647936",
+        "is_identity_verified": false,
+        "location": "shtwt od twt drugtwt💥",
+        "most_recent_tweet_id": "2126249332915732716",
+        "name": "MAMA they said ima terrorist3.0",
+        "pinned_tweet_id": "2126200243545067889",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098820817748647936/1795760313",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126198928345636864/74U3hX49_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 36,
+          "like_count": 99,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "404notfoundkiu3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

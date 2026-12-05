@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2106979310963941427",
+    "created_at": "2026-10-05T05:26:28.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T06:26:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106979310963941427"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/life1564847/st…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/life1564847/status/2106768798883680535",
+          "start": 4,
+          "url": "https://t.co/r8uC6ZCW6X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106979310963941427",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106768798883680535",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我每天 https://t.co/r8uC6ZCW6X"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2106979310963941427",
+        "created_at": "2026-10-05T05:26:28.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:26:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106979310963941427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/life1564847/st…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/life1564847/status/2106768798883680535",
+              "start": 4,
+              "url": "https://t.co/r8uC6ZCW6X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106979310963941427",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106768798883680535",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我每天 https://t.co/r8uC6ZCW6X"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2027535879682854912",
+        "conversation_id": "2106768798883680535",
+        "created_at": "2026-10-04T15:29:58.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T16:29:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106768798883680535"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106768798883680535",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 22790,
+          "like_count": 439,
+          "quote_count": 1,
+          "reply_count": 145,
+          "retweet_count": 55
+        },
+        "reply_settings": "everyone",
+        "text": "唉对不起。我又想哭了呀。我感觉你没有以前在意我了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2106979310963941427",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 104,
+          "like_count": 675,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 273
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-28T00:06:52.000Z",
+        "description": "不约不谈不聊骚 可以来找我聊天\n本人无脑发言 不是男的不是女的不是人\n而我呢只是一个神秘人 \n我每天上线就是乐乐发言承受能力堪比薯片\n匿名：https://t.co/hozAZCEENM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/life36465",
+                "end": 93,
+                "expanded_url": "https://ngl.link/life36465",
+                "start": 70,
+                "url": "https://t.co/hozAZCEENM"
+              }
+            ]
+          }
+        },
+        "id": "2027535879682854912",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2106912207569322084",
+        "name": "life",
+        "pinned_tweet_id": "2103085069749330252",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 93,
+          "like_count": 9598,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 1299
+        },
+        "url": "",
+        "username": "life1564847",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

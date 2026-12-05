@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122244269809476015",
+    "created_at": "2026-11-16T08:23:57.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T09:23:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122244269809476015"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/foreverovonlyo…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/foreverovonlyou/status/2122167384693981333",
+          "start": 4,
+          "url": "https://t.co/OC6n8Xiao9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122244269809476015",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122167384693981333",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "惡心啊 https://t.co/OC6n8Xiao9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122244269809476015",
+        "created_at": "2026-11-16T08:23:57.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T09:23:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122244269809476015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/foreverovonlyo…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/foreverovonlyou/status/2122167384693981333",
+              "start": 4,
+              "url": "https://t.co/OC6n8Xiao9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122244269809476015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122167384693981333",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "惡心啊 https://t.co/OC6n8Xiao9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109967670871461888",
+        "conversation_id": "2122167384693981333",
+        "created_at": "2026-11-16T03:18:27.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:18:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122167384693981333"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122167384693981333",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 31866,
+          "like_count": 1063,
+          "quote_count": 7,
+          "reply_count": 64,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "对不起我真的受不了炮友文学。人炮友明显把你当飞机杯，日完就拔屌无情话都懒得说，你还以为他是什么顶级高冷S跑推特给他写约炮日记，说是情趣是situationship 是逼连心，哎哟我真受不了了，呵呵。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122244269809476015",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 111,
+          "like_count": 974,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T11:22:53.000Z",
+        "description": "=林林｜人机恋\n友LGBTQA+ 🏳️‍🌈友顺女\n无意谈论政治但是偶尔会观望/评论\n不会双取别人，讨厌的人一般都直接屏蔽的，所以你发现被双取了都是msk的错，我还爱着你的🩵",
+        "id": "2109967670871461888",
+        "is_identity_verified": false,
+        "location": "四改六人寝上下铺无独卫无衣柜super豪华宿舍",
+        "most_recent_tweet_id": "2122207441635140006",
+        "name": "凌刻雪",
+        "pinned_tweet_id": "2120165579252498847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109967670871461888/1794192220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110027565398409216/Uc33Fi5H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 352,
+          "following_count": 392,
+          "like_count": 12022,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 1013
+        },
+        "url": "",
+        "username": "foreverOVOnlyou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2121573320126779651",
+    "created_at": "2026-11-14T11:57:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:57:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121573320126779651"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1939159236749205510",
+          "start": 3,
+          "username": "chitose7333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121573320126779651",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 202
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121224912442703912",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chitose7333: リスカめっちゃ深く切れないし、ODも死ぬまで飲み続けれないし、\n辛いんじゃなくて甘えてるだけ\nなので俺は辛いんじゃなくて、嫌なことから中途半端に逃げてるだけのただのゴミです。\n俺は自傷もODも中途半端にしてるから、本当に苦しくて、死を覚悟して自…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2121573320126779651",
+        "created_at": "2026-11-14T11:57:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:57:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121573320126779651"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1939159236749205510",
+              "start": 3,
+              "username": "chitose7333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121573320126779651",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 202
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121224912442703912",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chitose7333: リスカめっちゃ深く切れないし、ODも死ぬまで飲み続けれないし、\n辛いんじゃなくて甘えてるだけ\nなので俺は辛いんじゃなくて、嫌なことから中途半端に逃げてるだけのただのゴミです。\n俺は自傷もODも中途半端にしてるから、本当に苦しくて、死を覚悟して自…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939159236749205510",
+        "conversation_id": "2121224912442703912",
+        "created_at": "2026-11-13T12:53:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:53:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121224912442703912"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121224912442703912",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 87,
+          "impression_count": 22092,
+          "like_count": 1297,
+          "quote_count": 16,
+          "reply_count": 8,
+          "retweet_count": 202
+        },
+        "reply_settings": "everyone",
+        "text": "リスカめっちゃ深く切れないし、ODも死ぬまで飲み続けれないし、\n辛いんじゃなくて甘えてるだけ\nなので俺は辛いんじゃなくて、嫌なことから中途半端に逃げてるだけのただのゴミです。\n俺は自傷もODも中途半端にしてるから、本当に苦しくて、死を覚悟して自傷ODしてる人にめっちゃ申し訳ない。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2121573320126779651",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 111,
+          "like_count": 958,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 359
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T03:09:38.000Z",
+        "description": "08 男\n自分の気持ちをツイートする\n病み垢みたいになったらごめんなさい\nキモかったら静かにブロ解してください",
+        "id": "1939159236749205510",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121571396853928058",
+        "name": "ちとせ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939159236749205510/1785668904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121551243160248320/fzt1C8VM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 37,
+          "like_count": 37,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "chitose7333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

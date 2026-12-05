@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2114441499907953139",
+    "created_at": "2026-10-25T19:45:30.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T20:45:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114443250409041964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2057405661714231296",
+          "start": 0,
+          "username": "juantoudaz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114443250409041964",
+    "in_reply_to_user_id": "2075670932119859200",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114441499907953139",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@juantoudaz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1459,
+        "media_key": "3_2114441492899180544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVgBVcKaMAAHyzK.jpg",
+        "width": 1640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2114441499907953139",
+        "created_at": "2026-10-25T19:45:30.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T20:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114443250409041964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2057405661714231296",
+              "start": 0,
+              "username": "juantoudaz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114443250409041964",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114441499907953139",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@juantoudaz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114441492899180544"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114441499907953139",
+        "created_at": "2026-10-25T19:38:32.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T20:38:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114441499907953139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y8xClfpUOd",
+              "end": 84,
+              "expanded_url": "https://x.com/_1wf_0/status/2114441499907953139/photo/1",
+              "media_key": "3_2114441492899180544",
+              "start": 61,
+              "url": "https://t.co/Y8xClfpUOd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114441499907953139",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114441492899180544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你在完全不知道发生什么我的处理方式之后 就因为我割手 就选择用最恶毒的话骂我 真的合理吗？你不要说的你三观多对好吗很恶心 https://t.co/Y8xClfpUOd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2114443250409041964",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 112,
+          "like_count": 861,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 393
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T10:21:29.000Z",
+        "description": "谁能想到 如此恶俗的我 其实是个纯情的人呢",
+        "id": "2057405661714231296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114439535870492988",
+        "name": "Dew.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057405661714231296/1779359022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057406854364606464/WA4v1Ooo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 20,
+          "like_count": 89,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 137
+        },
+        "url": "",
+        "username": "juantoudaz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

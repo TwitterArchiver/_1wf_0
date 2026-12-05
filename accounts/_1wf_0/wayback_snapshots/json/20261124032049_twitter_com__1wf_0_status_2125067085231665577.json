@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2125067085231665577",
+    "created_at": "2026-11-24T03:20:49.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T04:20:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125067085231665577"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bazhangyin000/…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/bazhangyin000/status/2124847794062291074",
+          "start": 18,
+          "url": "https://t.co/NVaUHQg2H4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125067085231665577",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124847794062291074",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "多p就是他媽的腦殘玩法什麼換妻也是 https://t.co/NVaUHQg2H4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2125067085231665577",
+        "created_at": "2026-11-24T03:20:49.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:20:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125067085231665577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bazhangyin000/…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/bazhangyin000/status/2124847794062291074",
+              "start": 18,
+              "url": "https://t.co/NVaUHQg2H4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125067085231665577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124847794062291074",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "多p就是他媽的腦殘玩法什麼換妻也是 https://t.co/NVaUHQg2H4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100497470359003136",
+        "conversation_id": "2124847794062291074",
+        "created_at": "2026-11-23T12:49:26.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:49:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124847794062291074"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124847794062291074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 100059,
+          "like_count": 1019,
+          "quote_count": 12,
+          "reply_count": 53,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "非常。极其。厌恶。3p是两女一男的形式。\n我真的非常讨厌竞争，每一个瞬间都要证明自己的价值和用处，让我觉得疲惫又吃力。一辈子都在追求上岸，从小学进特长班，到初中进重点班、高中进重点高中、大学进王牌专业，再到考研、奖学金、省奖国奖…我真的太疲惫了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2125067085231665577",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 139,
+          "like_count": 1052,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 396
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T08:11:16.000Z",
+        "description": "170/53\n记录一些xp碎碎念～\n不准搬运🚫宝们看到帮我点点举报…\n（不看评论只看私信）",
+        "id": "2100497470359003136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125059326297706757",
+        "name": "kismet.",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100498296985051136/8wvU0LgX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 29,
+          "like_count": 317,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "bazhangyin000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

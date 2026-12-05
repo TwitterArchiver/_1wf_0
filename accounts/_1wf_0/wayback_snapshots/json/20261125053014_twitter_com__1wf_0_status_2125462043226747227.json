@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "id": "1401962477756162049",
+          "name": "Visual kei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1401962477756162049",
+          "name": "Visual kei"
+        }
+      }
+    ],
+    "conversation_id": "2125462043226747227",
+    "created_at": "2026-11-25T05:30:14.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:30:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125462043226747227"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 133,
+          "start": 129,
+          "tag": "地雷系"
+        },
+        {
+          "end": 137,
+          "start": 134,
+          "tag": "v系"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2120325720920739840",
+          "start": 3,
+          "username": "Kaneshiroiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125462043226747227",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125398147916873987",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kaneshiroiii: 🔝重新挂个置顶\n我是kk\n本质是个爱od爱自伤的脑残就别和我计较了 \n爱我请投喂TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#地雷系 #v系 #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2125398133148712960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7uV1ybgAA0JZo.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2125398133148672000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7uV1ya4AAJ_uH.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "id": "1401962477756162049",
+              "name": "Visual kei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1401962477756162049",
+              "name": "Visual kei"
+            }
+          }
+        ],
+        "conversation_id": "2125462043226747227",
+        "created_at": "2026-11-25T05:30:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125462043226747227"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 133,
+              "start": 129,
+              "tag": "地雷系"
+            },
+            {
+              "end": 137,
+              "start": 134,
+              "tag": "v系"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2120325720920739840",
+              "start": 3,
+              "username": "Kaneshiroiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125462043226747227",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125398147916873987",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kaneshiroiii: 🔝重新挂个置顶\n我是kk\n本质是个爱od爱自伤的脑残就别和我计较了 \n爱我请投喂TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#地雷系 #v系 #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125398133148712960",
+            "3_2125398133148672000"
+          ]
+        },
+        "author_id": "2120325720920739840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "id": "1401962477756162049",
+              "name": "Visual kei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1401962477756162049",
+              "name": "Visual kei"
+            }
+          }
+        ],
+        "conversation_id": "2125398147916873987",
+        "created_at": "2026-11-25T01:16:21.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:16:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125398147916873987"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 115,
+              "start": 111,
+              "tag": "地雷系"
+            },
+            {
+              "end": 119,
+              "start": 116,
+              "tag": "v系"
+            },
+            {
+              "end": 123,
+              "start": 120,
+              "tag": "门槛"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1fCi4010DV",
+              "end": 147,
+              "expanded_url": "https://x.com/Kaneshiroiii/status/2125398147916873987/photo/1",
+              "media_key": "3_2125398133148712960",
+              "start": 124,
+              "url": "https://t.co/1fCi4010DV"
+            },
+            {
+              "display_url": "pic.x.com/1fCi4010DV",
+              "end": 147,
+              "expanded_url": "https://x.com/Kaneshiroiii/status/2125398147916873987/photo/2",
+              "media_key": "3_2125398133148672000",
+              "start": 124,
+              "url": "https://t.co/1fCi4010DV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125398147916873987",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125398133148712960"
+          },
+          {
+            "media_key": "3_2125398133148672000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2385,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "🔝重新挂个置顶\n我是kk\n本质是个爱od爱自伤的脑残就别和我计较了 \n爱我请投喂TvT我想交房租\n我很温良喜欢和老傻子网蛆神人玩\n可以找我线下面基喵\n顺直小心了我的劳荣枝人格会按耐不住\n欢迎天使女孩互转互fo🥰我会很爱你\n#地雷系 #v系 #门槛 https://t.co/1fCi4010DV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2125462043226747227",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303,
+          "following_count": 137,
+          "like_count": 1060,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 403
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T01:21:00.000Z",
+        "description": "我不认识你你不要害我欧坤？我无心与你一决高下\n🚪88/188/288/520\n懵逼的活着oder/地雷女 \n喜欢我请打口支持喵",
+        "id": "2120325720920739840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125452180220190731",
+        "name": "天使2号机",
+        "pinned_tweet_id": "2125398147916873987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120325720920739840/1794360452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120326303694102528/WPjb5a9f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 77,
+          "like_count": 275,
+          "listed_count": 2,
+          "media_count": 15,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "Kaneshiroiii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

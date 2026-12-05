@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114419738646626307"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2114419747614052592",
+    "created_at": "2026-10-25T18:12:06.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:12:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114419747614052592"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2057405661714231296",
+          "start": 0,
+          "username": "juantoudaz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RFQZnKuQLH",
+          "end": 39,
+          "expanded_url": "https://x.com/_1wf_0/status/2114419747614052592/photo/1",
+          "media_key": "3_2114419738646626307",
+          "start": 16,
+          "url": "https://t.co/RFQZnKuQLH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114419747614052592",
+    "in_reply_to_user_id": "2057405661714231296",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114419738646626307"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@juantoudaz 叫妈妈 https://t.co/RFQZnKuQLH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 616,
+        "media_key": "3_2114419738646626307",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVftjLQbQAMmZ-_.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114419738646626307"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2114419747614052592",
+        "created_at": "2026-10-25T18:12:06.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:12:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114419747614052592"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2057405661714231296",
+              "start": 0,
+              "username": "juantoudaz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RFQZnKuQLH",
+              "end": 39,
+              "expanded_url": "https://x.com/_1wf_0/status/2114419747614052592/photo/1",
+              "media_key": "3_2114419738646626307",
+              "start": 16,
+              "url": "https://t.co/RFQZnKuQLH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114419747614052592",
+        "in_reply_to_user_id": "2057405661714231296",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114419738646626307"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@juantoudaz 叫妈妈 https://t.co/RFQZnKuQLH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2114419747614052592",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 112,
+          "like_count": 849,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 392
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-21T10:21:29.000Z",
+        "description": "杂口杂口",
+        "id": "2057405661714231296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114419649152700590",
+        "name": "Dew.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057405661714231296/1779359022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057406854364606464/WA4v1Ooo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 16,
+          "like_count": 86,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 108
+        },
+        "url": "",
+        "username": "juantoudaz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

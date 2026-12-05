@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2110199376144740862",
+    "created_at": "2026-10-14T09:27:18.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T10:27:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110301409380036921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2107414938973323264",
+          "start": 0,
+          "username": "Cold_Ice_Winter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110301409380036921",
+    "in_reply_to_user_id": "2107414938973323264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110244284733792589",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cold_Ice_Winter 謝謝謝謝你😚😚😚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T09:27:18.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110301409380036921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2107414938973323264",
+              "start": 0,
+              "username": "Cold_Ice_Winter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110301409380036921",
+        "in_reply_to_user_id": "2107414938973323264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110244284733792589",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cold_Ice_Winter 謝謝謝謝你😚😚😚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107414938973323264",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T05:40:18.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:40:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110244284733792589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110244284733792589",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110199376144740862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 生日快乐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2110301409380036921",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 140,
+          "following_count": 105,
+          "like_count": 755,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 343
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T10:18:49.000Z",
+        "description": "一只碳基生物",
+        "id": "2107414938973323264",
+        "is_identity_verified": false,
+        "location": "冰川",
+        "most_recent_tweet_id": "2110250783098949874",
+        "name": "独",
+        "pinned_tweet_id": "2109193790506602537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107414938973323264/1791706328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109194785508700160/VFGR0Rd1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 70,
+          "like_count": 674,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 229
+        },
+        "url": "",
+        "username": "Cold_Ice_Winter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

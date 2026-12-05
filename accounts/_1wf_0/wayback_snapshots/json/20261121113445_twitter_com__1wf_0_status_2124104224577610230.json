@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2124093424148324362",
+    "created_at": "2026-11-21T11:34:45.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:34:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124104224577610230"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2094427011850887168",
+          "start": 0,
+          "username": "clematis329"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124104224577610230",
+    "in_reply_to_user_id": "2094427011850887168",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124095787441463506",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@clematis329 (⸝⸝› з ‹⸝⸝)♡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2124093424148324362",
+        "created_at": "2026-11-21T11:34:45.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:34:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124104224577610230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2094427011850887168",
+              "start": 0,
+              "username": "clematis329"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124104224577610230",
+        "in_reply_to_user_id": "2094427011850887168",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124095787441463506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@clematis329 (⸝⸝› з ‹⸝⸝)♡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094427011850887168",
+        "conversation_id": "2124093424148324362",
+        "created_at": "2026-11-21T11:01:14.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:01:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124095787441463506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124095787441463506",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124093424148324362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 恭喜w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2124104224577610230",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 129,
+          "like_count": 1027,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 388
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T14:18:38.000Z",
+        "description": "这边是铁线莲、莲莲 | 07 156 CW41 GW39 |  梦想是成为绝美病み系女子 | 一个人生活但是有点缺钱，日常站街🚪52能一直和你聊天，喜欢的话请多多支持，すきよ",
+        "id": "2094427011850887168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124102189190926472",
+        "name": "铁线莲",
+        "pinned_tweet_id": "2114586810294861834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094427011850887168/1794519275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114636687062269952/avLrv-go_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 237,
+          "like_count": 1843,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 688
+        },
+        "url": "",
+        "username": "clematis329",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2107520368361828629",
+    "created_at": "2026-10-06T17:16:26.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T18:16:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107520368361828629"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1839429620489437184",
+          "start": 3,
+          "username": "lovexuyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107520368361828629",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 56
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107177429785841892",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lovexuyu: 我好想跟我喜欢的人打电话…想听着对方的声音 只要是对我说的话我都会觉得很好听 就算不说话听着他的呼吸声也很幸福…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2107520368361828629",
+        "created_at": "2026-10-06T17:16:26.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:16:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107520368361828629"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1839429620489437184",
+              "start": 3,
+              "username": "lovexuyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107520368361828629",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107177429785841892",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lovexuyu: 我好想跟我喜欢的人打电话…想听着对方的声音 只要是对我说的话我都会觉得很好听 就算不说话听着他的呼吸声也很幸福…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839429620489437184",
+        "conversation_id": "2107177429785841892",
+        "created_at": "2026-10-05T18:33:43.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T19:33:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107177429785841892"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107177429785841892",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8697,
+          "like_count": 257,
+          "quote_count": 8,
+          "reply_count": 30,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "我好想跟我喜欢的人打电话…想听着对方的声音 只要是对我说的话我都会觉得很好听 就算不说话听着他的呼吸声也很幸福…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2107520368361828629",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 104,
+          "like_count": 681,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T22:19:44.000Z",
+        "description": "no人 ə^o7！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E7%A8%9A1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E7%A8%9A1",
+                "start": 0,
+                "url": "https://t.co/SL8DvlqyRK"
+              }
+            ]
+          }
+        },
+        "id": "1839429620489437184",
+        "is_identity_verified": false,
+        "location": "神总是忧郁的",
+        "most_recent_tweet_id": "2107500711550619985",
+        "name": "稚",
+        "pinned_tweet_id": "2107353531355382241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839429620489437184/1789691668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106361485467516929/imXO4WSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1157,
+          "following_count": 31,
+          "like_count": 665,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 579
+        },
+        "url": "https://t.co/SL8DvlqyRK",
+        "username": "lovexuyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

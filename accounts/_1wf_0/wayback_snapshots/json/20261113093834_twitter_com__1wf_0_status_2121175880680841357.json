@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2121175880680841357",
+    "created_at": "2026-11-13T09:38:34.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T10:38:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121175880680841357"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/_1wf_0/status/…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/_1wf_0/status/2121174624411242672",
+          "start": 8,
+          "url": "https://t.co/DBhHSPncUT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121175880680841357",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121174624411242672",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "转的抽发红包。 https://t.co/DBhHSPncUT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121174615674511360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_tExHa4AAPF7y.jpg",
+        "width": 1562
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121174615657738240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_tExDa8AAD-5n.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1804,
+        "media_key": "3_2121174615666089984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_tExFaYAAoSTq.jpg",
+        "width": 1205
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2121175880680841357",
+        "created_at": "2026-11-13T09:38:34.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121175880680841357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_1wf_0/status/…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/_1wf_0/status/2121174624411242672",
+              "start": 8,
+              "url": "https://t.co/DBhHSPncUT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121175880680841357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121174624411242672",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转的抽发红包。 https://t.co/DBhHSPncUT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121174615674511360",
+            "3_2121174615657738240",
+            "3_2121174615666089984"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2121174624411242672",
+        "created_at": "2026-11-13T09:33:34.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:33:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121174624411242672"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kien1VLHF9",
+              "end": 79,
+              "expanded_url": "https://x.com/_1wf_0/status/2121174624411242672/photo/1",
+              "media_key": "3_2121174615674511360",
+              "start": 56,
+              "url": "https://t.co/kien1VLHF9"
+            },
+            {
+              "display_url": "pic.x.com/kien1VLHF9",
+              "end": 79,
+              "expanded_url": "https://x.com/_1wf_0/status/2121174624411242672/photo/2",
+              "media_key": "3_2121174615657738240",
+              "start": 56,
+              "url": "https://t.co/kien1VLHF9"
+            },
+            {
+              "display_url": "pic.x.com/kien1VLHF9",
+              "end": 79,
+              "expanded_url": "https://x.com/_1wf_0/status/2121174624411242672/photo/3",
+              "media_key": "3_2121174615666089984",
+              "start": 56,
+              "url": "https://t.co/kien1VLHF9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121174624411242672",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121174615674511360"
+          },
+          {
+            "media_key": "3_2121174615657738240"
+          },
+          {
+            "media_key": "3_2121174615666089984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "置頂 \nTT/涙｜09｜♀｜HK｜\nbpd｜思覺失調｜自傷｜\n\n🚪88 好友純綠位\n互轉大歡迎｜査成份回fol https://t.co/kien1VLHF9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2121175880680841357",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 108,
+          "like_count": 953,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 348
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2126238417210212673",
+    "created_at": "2026-11-27T15:08:39.000Z",
+    "display_text_range": [
+      23,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:08:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126332381921685895"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1932018130731311105",
+          "start": 0,
+          "username": "IkTio85598"
+        },
+        {
+          "end": 22,
+          "id": "2106730957994594304",
+          "start": 12,
+          "username": "qwqkawqyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126332381921685895",
+    "in_reply_to_user_id": "1932018130731311105",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126238417210212673",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IkTio85598 @qwqkawqyi 這照片是你嗎對不起之前不知道你長這樣，現在還能再聊嗎？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2126238408544804864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHqkTka4AAF3a6.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2126238417210212673",
+        "created_at": "2026-11-27T15:08:39.000Z",
+        "display_text_range": [
+          23,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:08:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126332381921685895"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1932018130731311105",
+              "start": 0,
+              "username": "IkTio85598"
+            },
+            {
+              "end": 22,
+              "id": "2106730957994594304",
+              "start": 12,
+              "username": "qwqkawqyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126332381921685895",
+        "in_reply_to_user_id": "1932018130731311105",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126238417210212673",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IkTio85598 @qwqkawqyi 這照片是你嗎對不起之前不知道你長這樣，現在還能再聊嗎？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126238408544804864"
+          ]
+        },
+        "author_id": "1932018130731311105",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Language Learning",
+              "id": "852226935044194304",
+              "name": "Language learning"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1364632995655610377",
+              "name": "Chinese language learning "
+            }
+          }
+        ],
+        "conversation_id": "2126238417210212673",
+        "created_at": "2026-11-27T08:55:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:55:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126238417210212673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/upF1MtW8am",
+              "end": 164,
+              "expanded_url": "https://x.com/IkTio85598/status/2126238417210212673/photo/1",
+              "media_key": "3_2126238408544804864",
+              "start": 141,
+              "url": "https://t.co/upF1MtW8am"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126238417210212673",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126238408544804864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2560,
+          "like_count": 37,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "やあ！私は日本出身の中学生です。中国がとても好きで、日中友好です。現在、中国語の学習に挑戦しています。中国の女性が大好きで、胸とお尻が大きいです。日本の女性は胸が小さく、私の先生やコンビニのお姉さんも私に片思いしています、はは😂これが私の自撮りです。友達になってもよろしいですか？ https://t.co/upF1MtW8am"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2126332381921685895",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 150,
+          "like_count": 1078,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 315
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "同等生物 我们急需一些拯救世界的帮助",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pr80137",
+                "end": 23,
+                "expanded_url": "https://t.me/pr80137",
+                "start": 0,
+                "url": "https://t.co/0CNCNidqtI"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "location": "加入我的频道",
+        "most_recent_tweet_id": "2126321171709014397",
+        "name": "晴天",
+        "pinned_tweet_id": "2121857758937190871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125211156881248256/ArymX58f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 95,
+          "like_count": 1927,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 925
+        },
+        "url": "https://t.co/0CNCNidqtI",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T13:01:06.000Z",
+        "description": "死体\n· 恋愛中\n0→switch\n真的喜歡發顏文字^⎚‸⎚^和emoji🥺\n不知道說什麼所以一般不說話😶",
+        "id": "2106730957994594304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126321147302355048",
+        "name": "mmmmmmmmmmmmmm",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106730957994594304/1793884015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121314997473312768/X2u6zCfC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 359,
+          "like_count": 1316,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 437
+        },
+        "url": "",
+        "username": "qwqkawqyi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

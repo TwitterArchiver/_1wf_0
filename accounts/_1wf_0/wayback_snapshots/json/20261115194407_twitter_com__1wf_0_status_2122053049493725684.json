@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122053049493725684",
+    "created_at": "2026-11-15T19:44:07.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T20:44:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122053049493725684"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ggnka_icha/sta…",
+          "end": 109,
+          "expanded_url": "https://twitter.com/ggnka_icha/status/2121926686723739746",
+          "start": 86,
+          "url": "https://t.co/PGIjsoDujS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122053049493725684",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121926686723739746",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这他妈什么心理 没有爱的 性爱很恶心 感觉到对方不够爱的时候 一点性欲都没有 是都不想聊这种话题 也不会想去和他做 不然我们是什么炮友啊 不能爱 可以做爱是他妈什么鬼东西 https://t.co/PGIjsoDujS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122053049493725684",
+        "created_at": "2026-11-15T19:44:07.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:44:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122053049493725684"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ggnka_icha/sta…",
+              "end": 109,
+              "expanded_url": "https://twitter.com/ggnka_icha/status/2121926686723739746",
+              "start": 86,
+              "url": "https://t.co/PGIjsoDujS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122053049493725684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121926686723739746",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这他妈什么心理 没有爱的 性爱很恶心 感觉到对方不够爱的时候 一点性欲都没有 是都不想聊这种话题 也不会想去和他做 不然我们是什么炮友啊 不能爱 可以做爱是他妈什么鬼东西 https://t.co/PGIjsoDujS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4787642778",
+        "conversation_id": "2121926686723739746",
+        "created_at": "2026-11-15T11:22:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121926686723739746"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121926686723739746",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "不安型愛着障害は「セックスを提供して初めて認めてもらえる」という心理がある。本当は気分が乗らない夜でも、彼に求められると断れない。断ったら嫌われる、体を許している間だけは必要とされている、そう思い込んでしまうから。でも体で繋ぎとめた関係は、終わったあとに余計さみしくなるだけだと思う。何もしなくても隣にいてくれる男かどうか、まずそこを見てほしい。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 17806,
+          "like_count": 571,
+          "quote_count": 20,
+          "reply_count": 4,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "不安型愛着障害は「セックスを提供して初めて認めてもらえる」という心理がある。本当は気分が乗らない夜でも、彼に求められると断れない。断ったら嫌われる、体を許している間だけは必要とされている、そう思い込んでしまうから。でも体で繋ぎとめた関係は、終わったあとに余計さみしくなるだけだと思"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122053049493725684",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 113,
+          "like_count": 965,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 365
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-20T08:00:24.000Z",
+        "description": "機能不全家庭育ち→夜職→カウンセラー→恋愛コラムニスト｜メンヘラ女子が幸せになるための方法を書いてます。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/ggnka_icha",
+                "end": 23,
+                "expanded_url": "https://note.com/ggnka_icha",
+                "start": 0,
+                "url": "https://t.co/hhl1FMQxFL"
+              }
+            ]
+          }
+        },
+        "id": "4787642778",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121947512085041641",
+        "name": "限界社不ちゃん",
+        "pinned_tweet_id": "2121124033567850831",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121213300100984832/tGmR_dRb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99405,
+          "following_count": 11,
+          "like_count": 6318,
+          "listed_count": 243,
+          "media_count": 180,
+          "tweet_count": 6408
+        },
+        "url": "https://t.co/hhl1FMQxFL",
+        "username": "ggnka_icha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

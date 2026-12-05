@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107071588357263360"
+      ],
+      "media_source_tweet_id": [
+        "2107071597924516073"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2107521492410159185",
+    "created_at": "2026-10-06T17:20:54.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T18:20:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107521492410159185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2106085409554128896",
+          "start": 3,
+          "username": "Carolineyz3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EfTGiGVMd5",
+          "end": 51,
+          "expanded_url": "https://x.com/Carolineyz3/status/2107071597924516073/photo/1",
+          "media_key": "3_2107071588357263360",
+          "start": 28,
+          "url": "https://t.co/EfTGiGVMd5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107521492410159185",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2107071588357263360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7358
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107071597924516073",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Carolineyz3: you and me https://t.co/EfTGiGVMd5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1016,
+        "media_key": "3_2107071588357263360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3SciRaUAAMVFi.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107071588357263360"
+          ],
+          "media_source_tweet_id": [
+            "2107071597924516073"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2107521492410159185",
+        "created_at": "2026-10-06T17:20:54.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:20:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107521492410159185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2106085409554128896",
+              "start": 3,
+              "username": "Carolineyz3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EfTGiGVMd5",
+              "end": 51,
+              "expanded_url": "https://x.com/Carolineyz3/status/2107071597924516073/photo/1",
+              "media_key": "3_2107071588357263360",
+              "start": 28,
+              "url": "https://t.co/EfTGiGVMd5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107521492410159185",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2107071588357263360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7358
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107071597924516073",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Carolineyz3: you and me https://t.co/EfTGiGVMd5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107071588357263360"
+          ]
+        },
+        "author_id": "2106085409554128896",
+        "conversation_id": "2107071597924516073",
+        "created_at": "2026-10-05T11:33:11.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:33:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107071597924516073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EfTGiGVMd5",
+              "end": 34,
+              "expanded_url": "https://x.com/Carolineyz3/status/2107071597924516073/photo/1",
+              "media_key": "3_2107071588357263360",
+              "start": 11,
+              "url": "https://t.co/EfTGiGVMd5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107071597924516073",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2107071588357263360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3604,
+          "impression_count": 1157033,
+          "like_count": 44902,
+          "quote_count": 1574,
+          "reply_count": 301,
+          "retweet_count": 7358
+        },
+        "reply_settings": "everyone",
+        "text": "you and me https://t.co/EfTGiGVMd5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2107521492410159185",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 104,
+          "like_count": 687,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T18:15:30.000Z",
+        "description": "Why are you crying?",
+        "id": "2106085409554128896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107410114328367406",
+        "name": "Caroline",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106085409554128896/1790969800",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106106107043463168/YXB4eZFF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 51,
+          "like_count": 21,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "Carolineyz3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

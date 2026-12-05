@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2117371814532030866",
+    "created_at": "2026-11-02T21:42:34.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T22:42:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117371814532030866"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2056266260871262208",
+          "start": 3,
+          "username": "yuudecideall"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117371814532030866",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117235785787379800",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuudecideall: 对滥交的人永久保持鄙夷态度 看不起这些无法控制自己逼屌的蠢人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2117371814532030866",
+        "created_at": "2026-11-02T21:42:34.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T22:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117371814532030866"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2056266260871262208",
+              "start": 3,
+              "username": "yuudecideall"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117371814532030866",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117235785787379800",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuudecideall: 对滥交的人永久保持鄙夷态度 看不起这些无法控制自己逼屌的蠢人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2056266260871262208",
+        "conversation_id": "2117235785787379800",
+        "created_at": "2026-11-02T12:42:02.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:42:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117235785787379800"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117235785787379800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2784,
+          "like_count": 86,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "对滥交的人永久保持鄙夷态度 看不起这些无法控制自己逼屌的蠢人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2117371814532030866",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 111,
+          "like_count": 902,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 400
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-18T06:51:47.000Z",
+        "description": "最具魅力的女孩子的推特账号",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/yuudecideall",
+                "end": 23,
+                "expanded_url": "https://t.me/yuudecideall",
+                "start": 0,
+                "url": "https://t.co/6phZcDpopL"
+              }
+            ]
+          }
+        },
+        "id": "2056266260871262208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117340227421479109",
+        "name": "yuu",
+        "pinned_tweet_id": "2100605383371104307",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056266260871262208/1789927640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101734668328742913/IO3VgerQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 830,
+          "following_count": 149,
+          "like_count": 5825,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 2839
+        },
+        "url": "https://t.co/6phZcDpopL",
+        "username": "yuudecideall",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

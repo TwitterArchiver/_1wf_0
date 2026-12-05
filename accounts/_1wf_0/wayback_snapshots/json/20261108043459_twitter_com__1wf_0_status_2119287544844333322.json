@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2119287544844333322",
+    "created_at": "2026-11-08T04:34:59.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T05:34:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119287544844333322"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1814242147605893120",
+          "start": 3,
+          "username": "hehuan333202"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119287544844333322",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119110236552519820",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hehuan333202: 人类有时候太奇怪了，明明创造了那么精妙的语言和文字，却在渴望挚爱或重要之人面前获得回应时，言不由衷、词不达意。只剩下悬空无措的手和一双流泪的眼睛。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2119287544844333322",
+        "created_at": "2026-11-08T04:34:59.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:34:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119287544844333322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1814242147605893120",
+              "start": 3,
+              "username": "hehuan333202"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119287544844333322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119110236552519820",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hehuan333202: 人类有时候太奇怪了，明明创造了那么精妙的语言和文字，却在渴望挚爱或重要之人面前获得回应时，言不由衷、词不达意。只剩下悬空无措的手和一双流泪的眼睛。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1814242147605893120",
+        "conversation_id": "2119110236552519820",
+        "created_at": "2026-11-07T16:50:26.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:50:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119110236552519820"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119110236552519820",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 4988,
+          "like_count": 259,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "人类有时候太奇怪了，明明创造了那么精妙的语言和文字，却在渴望挚爱或重要之人面前获得回应时，言不由衷、词不达意。只剩下悬空无措的手和一双流泪的眼睛。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2119287544844333322",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 108,
+          "like_count": 912,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 407
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-19T10:13:52.000Z",
+        "description": "以此观我，所见即所得。\nles/dom1/infj\n/私信会回/不接推广\n🚫原创文字禁止转载",
+        "id": "1814242147605893120",
+        "is_identity_verified": false,
+        "location": "52🚪",
+        "most_recent_tweet_id": "2119111645377200461",
+        "name": "疑心病",
+        "pinned_tweet_id": "2020350432917483651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1814242147605893120/1778738372",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113189439925325824/gP5Ts0AQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4411,
+          "following_count": 371,
+          "like_count": 4578,
+          "listed_count": 5,
+          "media_count": 63,
+          "tweet_count": 576
+        },
+        "url": "",
+        "username": "hehuan333202",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

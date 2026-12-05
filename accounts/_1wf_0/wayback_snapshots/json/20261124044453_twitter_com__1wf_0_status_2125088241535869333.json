@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2125088241535869333",
+    "created_at": "2026-11-24T04:44:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T05:44:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125088241535869333"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1943644689053233152",
+          "start": 3,
+          "username": "recordarias"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125088241535869333",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1230
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124871922416603140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @recordarias: coisas que pra mim são MUITO íntimas:\n- desabafar sobre minha família\n- chorar na sua frente\n- dizer “eu te amo”\n- permiti…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2125088241535869333",
+        "created_at": "2026-11-24T04:44:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:44:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125088241535869333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1943644689053233152",
+              "start": 3,
+              "username": "recordarias"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125088241535869333",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1230
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124871922416603140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @recordarias: coisas que pra mim são MUITO íntimas:\n- desabafar sobre minha família\n- chorar na sua frente\n- dizer “eu te amo”\n- permiti…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1943644689053233152",
+        "conversation_id": "2124871922416603140",
+        "created_at": "2026-11-23T14:25:19.000Z",
+        "display_text_range": [
+          0,
+          259
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:25:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124871922416603140"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124871922416603140",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 346,
+          "impression_count": 30829,
+          "like_count": 3610,
+          "quote_count": 68,
+          "reply_count": 7,
+          "retweet_count": 1230
+        },
+        "reply_settings": "everyone",
+        "text": "coisas que pra mim são MUITO íntimas:\n- desabafar sobre minha família\n- chorar na sua frente\n- dizer “eu te amo”\n- permitir toques físicos\n- atender ligações\n- demonstrar vulnerabilidade\n- receber ou dar abraços demorados\n- falar abertamente sobre o que sinto"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2125088241535869333",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 139,
+          "like_count": 1057,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 399
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-11T12:13:17.000Z",
+        "description": "Ative as notificações e fique por dentro de tudo 🔔",
+        "id": "1943644689053233152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125056059425292460",
+        "name": "Recordarias",
+        "pinned_tweet_id": "1992924987167293639",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943644689053233152/1755602956",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956782012800303104/VYo1k0JQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4647,
+          "following_count": 1730,
+          "like_count": 8519,
+          "listed_count": 2,
+          "media_count": 86,
+          "tweet_count": 3183
+        },
+        "url": "",
+        "username": "recordarias",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

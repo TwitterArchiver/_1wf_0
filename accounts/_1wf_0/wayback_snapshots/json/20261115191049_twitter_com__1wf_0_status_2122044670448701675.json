@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122044670448701675",
+    "created_at": "2026-11-15T19:10:49.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T20:10:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122044670448701675"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2087450430649544704",
+          "start": 3,
+          "username": "isouko125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122044670448701675",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 206
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121714154725884096",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @isouko125: 自伤很明显在全国绝大多数精神科心理科是被当成可接受的缓解方式 甚至于说自伤本身就是精神疾病的症状之一 你抓个重度精神病的跟医生说他天天割手能不能管管医生大概率是割吧割吧别死了就行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122044670448701675",
+        "created_at": "2026-11-15T19:10:49.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:10:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122044670448701675"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2087450430649544704",
+              "start": 3,
+              "username": "isouko125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122044670448701675",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 206
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121714154725884096",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @isouko125: 自伤很明显在全国绝大多数精神科心理科是被当成可接受的缓解方式 甚至于说自伤本身就是精神疾病的症状之一 你抓个重度精神病的跟医生说他天天割手能不能管管医生大概率是割吧割吧别死了就行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2087450430649544704",
+        "conversation_id": "2121714154725884096",
+        "created_at": "2026-11-14T21:17:28.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T22:17:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121714154725884096"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121714154725884096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 262,
+          "impression_count": 90802,
+          "like_count": 2791,
+          "quote_count": 31,
+          "reply_count": 28,
+          "retweet_count": 206
+        },
+        "reply_settings": "everyone",
+        "text": "自伤很明显在全国绝大多数精神科心理科是被当成可接受的缓解方式 甚至于说自伤本身就是精神疾病的症状之一 你抓个重度精神病的跟医生说他天天割手能不能管管医生大概率是割吧割吧别死了就行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122044670448701675",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 112,
+          "like_count": 958,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 362
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T08:07:29.000Z",
+        "description": "永遠に幻想の中で溺れている大号@shirochankawa1\n双相精分焦虑asd/无性别/泛性恋/爱好/碎碎念/尼特/电波系/病弱/💊恋痛症/黑深残/啥都沾点/oc/自设/二次元/消肿比/同类互fo喵/古早\nqq群854686674，一名外星高纬度生命\n日本語/English/한국어，这里是郁郁子二代目",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 15,
+                "username": "shirochankawa1"
+              }
+            ]
+          }
+        },
+        "id": "2087450430649544704",
+        "is_identity_verified": false,
+        "location": "宇宙",
+        "most_recent_tweet_id": "2122017104652353931",
+        "name": "鬱utsuko",
+        "pinned_tweet_id": "2111834990531289431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087450430649544704/1792110437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115174129318187008/FJtpp7Io_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 243,
+          "like_count": 3472,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 1160
+        },
+        "url": "",
+        "username": "isouko125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

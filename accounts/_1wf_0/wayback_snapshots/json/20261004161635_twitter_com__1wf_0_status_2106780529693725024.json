@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2106579459042357436",
+    "created_at": "2026-10-04T16:16:35.000Z",
+    "display_text_range": [
+      12,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T17:16:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106780529693725024"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1317541218457243648",
+          "start": 0,
+          "username": "pluie_lvie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106780529693725024",
+    "in_reply_to_user_id": "1317541218457243648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106579459042357436",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pluie_lvie 然后迷糊糊说话 之后对方就会夸你很可爱整天心情就会变得很好…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2106579459042357436",
+        "created_at": "2026-10-04T16:16:35.000Z",
+        "display_text_range": [
+          12,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:16:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106780529693725024"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1317541218457243648",
+              "start": 0,
+              "username": "pluie_lvie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106780529693725024",
+        "in_reply_to_user_id": "1317541218457243648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106579459042357436",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pluie_lvie 然后迷糊糊说话 之后对方就会夸你很可爱整天心情就会变得很好…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1317541218457243648",
+        "conversation_id": "2106579459042357436",
+        "created_at": "2026-10-04T02:57:36.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T03:57:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106579459042357436"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106579459042357436",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 7897,
+          "like_count": 459,
+          "quote_count": 21,
+          "reply_count": 11,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "好きな人に朝起こされてみたい、、"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2106780529693725024",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 132,
+          "following_count": 104,
+          "like_count": 672,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 269
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-17T19:01:33.000Z",
+        "description": "18  | ♀︎ | 病み (?)｜自発苦手 (でもがんばるよ！)｜\n気軽にはなそうね！૮꒰ ˶• ༝ •˶꒱ა ♡",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "love-letter.club/to/pluie_lvie/",
+                "end": 23,
+                "expanded_url": "https://love-letter.club/to/pluie_lvie/",
+                "start": 0,
+                "url": "https://t.co/YVcSKDZ9c5"
+              }
+            ]
+          }
+        },
+        "id": "1317541218457243648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106724672134058175",
+        "name": "えり",
+        "pinned_tweet_id": "2084514521566347375",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1317541218457243648/1790310231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103339115735658496/1ZRBib-L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 388,
+          "like_count": 14166,
+          "listed_count": 6,
+          "media_count": 3,
+          "tweet_count": 706
+        },
+        "url": "https://t.co/YVcSKDZ9c5",
+        "username": "pluie_lvie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

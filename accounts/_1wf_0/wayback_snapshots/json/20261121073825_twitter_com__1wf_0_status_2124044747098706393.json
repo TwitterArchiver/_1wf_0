@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2124044747098706393",
+    "created_at": "2026-11-21T07:38:25.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T08:38:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124044747098706393"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/neverconvinced…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/neverconvinced/status/2123778131849019665",
+          "start": 2,
+          "url": "https://t.co/lyuYNqbL25"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124044747098706393",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123778131849019665",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "对 https://t.co/lyuYNqbL25"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2124044747098706393",
+        "created_at": "2026-11-21T07:38:25.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:38:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124044747098706393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/neverconvinced…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/neverconvinced/status/2123778131849019665",
+              "start": 2,
+              "url": "https://t.co/lyuYNqbL25"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124044747098706393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123778131849019665",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对 https://t.co/lyuYNqbL25"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1765301770211774464",
+        "conversation_id": "2123778131849019665",
+        "created_at": "2026-11-20T13:58:59.000Z",
+        "display_text_range": [
+          0,
+          203
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:58:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123778131849019665"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123778131849019665",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 26830,
+          "like_count": 1840,
+          "quote_count": 32,
+          "reply_count": 10,
+          "retweet_count": 435
+        },
+        "reply_settings": "everyone",
+        "text": "I am much more willing to forgive someone who can say \"I was wrong, I hurt you, and I will try to do better\" than someone who spends all their energy explaining why they were not wrong in the first place"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2124044747098706393",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 127,
+          "like_count": 1009,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-06T09:02:24.000Z",
+        "description": "",
+        "id": "1765301770211774464",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124043572970389932",
+        "name": "Kush",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116960750438948865/EdyD4O8V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11135,
+          "following_count": 6250,
+          "like_count": 359259,
+          "listed_count": 127,
+          "media_count": 2531,
+          "tweet_count": 161018
+        },
+        "url": "",
+        "username": "neverconvinced",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

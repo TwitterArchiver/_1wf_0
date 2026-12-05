@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2123760133524344952",
+    "created_at": "2026-11-20T12:47:28.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:47:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123760133524344952"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/silenstar14u/s…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/silenstar14u/status/2123089456303595833",
+          "start": 2,
+          "url": "https://t.co/JhF42d69kW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123760133524344952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123089456303595833",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "嗯 https://t.co/JhF42d69kW"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2123760133524344952",
+        "created_at": "2026-11-20T12:47:28.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123760133524344952"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/silenstar14u/s…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/silenstar14u/status/2123089456303595833",
+              "start": 2,
+              "url": "https://t.co/JhF42d69kW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123760133524344952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123089456303595833",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "嗯 https://t.co/JhF42d69kW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114257698116317184",
+        "conversation_id": "2123089456303595833",
+        "created_at": "2026-11-18T16:22:26.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:22:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123089456303595833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123089456303595833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 33173,
+          "like_count": 2032,
+          "quote_count": 21,
+          "reply_count": 22,
+          "retweet_count": 323
+        },
+        "reply_settings": "everyone",
+        "text": "如果世界上真的有吐真剂就好了，我要悄悄让你喝掉，这样你就可以告诉我，我是特别的那个吗，你对我抱有的感情超出朋友范围吗？你对我做出的在我看来暧昧的 举动是朋友间的亲昵吗？你喜欢我吗？你讨厌我吗？你排斥我对你的亲密吗？你想我吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2123760133524344952",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 125,
+          "like_count": 991,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T07:31:15.000Z",
+        "description": "烦死你了",
+        "id": "2114257698116317184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123735167504457757",
+        "name": "silenstar",
+        "pinned_tweet_id": "2120547593520546019",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114257698116317184/1793383087",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114259817330249728/MMKcIa_T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 3,
+          "like_count": 2768,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 508
+        },
+        "url": "",
+        "username": "silenstar14u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

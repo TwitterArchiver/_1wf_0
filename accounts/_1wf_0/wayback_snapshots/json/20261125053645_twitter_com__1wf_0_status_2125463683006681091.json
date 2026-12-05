@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2125463683006681091",
+    "created_at": "2026-11-25T05:36:45.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:36:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125463683006681091"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/noogaosama/sta…",
+          "end": 111,
+          "expanded_url": "https://twitter.com/noogaosama/status/2125135454660182327",
+          "start": 88,
+          "url": "https://t.co/u0duMWoStN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125463683006681091",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125135454660182327",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好恶心 评论真的是贱畜可能是 前男友拍流出 放一张照片在别人评论区什么都不说 然后一群男的就开始幻想 就说下海 甚至可能都不是一个人 就幻想上了 现实过的太差 看不的别人幸福 https://t.co/u0duMWoStN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2397,
+        "media_key": "3_2125134874071994369",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3-6JTbEAEv3-T.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2514,
+        "media_key": "3_2125134885803450368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3-61Aa4AAecMw.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2125463683006681091",
+        "created_at": "2026-11-25T05:36:45.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:36:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125463683006681091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/noogaosama/sta…",
+              "end": 111,
+              "expanded_url": "https://twitter.com/noogaosama/status/2125135454660182327",
+              "start": 88,
+              "url": "https://t.co/u0duMWoStN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125463683006681091",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125135454660182327",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好恶心 评论真的是贱畜可能是 前男友拍流出 放一张照片在别人评论区什么都不说 然后一群男的就开始幻想 就说下海 甚至可能都不是一个人 就幻想上了 现实过的太差 看不的别人幸福 https://t.co/u0duMWoStN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125134874071994369",
+            "3_2125134885803450368"
+          ]
+        },
+        "author_id": "1154074608",
+        "conversation_id": "2125135454660182327",
+        "created_at": "2026-11-24T07:52:30.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:52:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125135454660182327"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wOcLuMRUlK",
+              "end": 71,
+              "expanded_url": "https://x.com/NoOgaOsama/status/2125135454660182327/photo/1",
+              "media_key": "3_2125134874071994369",
+              "start": 48,
+              "url": "https://t.co/wOcLuMRUlK"
+            },
+            {
+              "display_url": "pic.x.com/wOcLuMRUlK",
+              "end": 71,
+              "expanded_url": "https://x.com/NoOgaOsama/status/2125135454660182327/photo/2",
+              "media_key": "3_2125134885803450368",
+              "start": 48,
+              "url": "https://t.co/wOcLuMRUlK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125135454660182327",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125134874071994369"
+          },
+          {
+            "media_key": "3_2125134885803450368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 601,
+          "impression_count": 922976,
+          "like_count": 1536,
+          "quote_count": 5,
+          "reply_count": 183,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "太可怕了！！！\n\n女孩子真不要下海\n\n现在太多偷拍的了\n\n被拍到的话\n\n 以后上岸都上不了😱😱 https://t.co/wOcLuMRUlK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2125463683006681091",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 304,
+          "following_count": 137,
+          "like_count": 1060,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 404
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-06T13:54:43.000Z",
+        "description": "币圈第一诗人",
+        "id": "1154074608",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125449323446219042",
+        "name": "加密鱼",
+        "pinned_tweet_id": "2104270038736003349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1154074608/1790008593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107052808340213760/l_8t6901_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7528,
+          "following_count": 5700,
+          "like_count": 7629,
+          "listed_count": 2,
+          "media_count": 770,
+          "tweet_count": 11409
+        },
+        "url": "",
+        "username": "NoOgaOsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

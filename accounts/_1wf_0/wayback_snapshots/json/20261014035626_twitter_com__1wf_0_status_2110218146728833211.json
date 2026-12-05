@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2110199376144740862",
+    "created_at": "2026-10-14T03:56:26.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T04:56:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110218146728833211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "934709614288936960",
+          "start": 0,
+          "username": "xyz52041412"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110218146728833211",
+    "in_reply_to_user_id": "934709614288936960",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110210611401650360",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xyz52041412 喵谢谢呀～🤍"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T03:56:26.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:56:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110218146728833211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "934709614288936960",
+              "start": 0,
+              "username": "xyz52041412"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110218146728833211",
+        "in_reply_to_user_id": "934709614288936960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110210611401650360",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xyz52041412 喵谢谢呀～🤍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "934709614288936960",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T03:26:30.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:26:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110210611401650360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110210611401650360",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110199376144740862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 森日快樂~"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2110218146728833211",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 105,
+          "like_count": 755,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 307
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-26T09:05:12.000Z",
+        "description": "|找個人跟我一起遊世界奇觀|\n職業那欄我都勾自由業/22y/漫畫收集症候群\n技能樹亂點一通の農二代/沒點高學歷但點了一堆無用技能\n技能樹：滅火/航海/無線電/農業/廚藝/雷達\n（還在想要點高農業、畜牧、廚藝還是金融\n登登登登 你說的很對喔",
+        "id": "934709614288936960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110210611401650360",
+        "name": "migi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/934709614288936960/1652147769",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511679692439553/StT6p-Zu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 138,
+          "like_count": 715,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 657
+        },
+        "url": "",
+        "username": "xyz52041412",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

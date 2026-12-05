@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2125909007483416925",
+    "created_at": "2026-11-27T15:05:15.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:05:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126331526527033820"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2076454167431049216",
+          "start": 0,
+          "username": "IziumiHana"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126331526527033820",
+    "in_reply_to_user_id": "2076454167431049216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125909007483416925",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IziumiHana 我操這麼帥→我操這麼萌"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 751,
+        "media_key": "3_2125908998813802496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC--IsaYAA0kKt.jpg",
+        "width": 584
+      },
+      {
+        "height": 960,
+        "media_key": "3_2125908998809702400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYC--Irb0AAZn6f.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2125909007483416925",
+        "created_at": "2026-11-27T15:05:15.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:05:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126331526527033820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2076454167431049216",
+              "start": 0,
+              "username": "IziumiHana"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126331526527033820",
+        "in_reply_to_user_id": "2076454167431049216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125909007483416925",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IziumiHana 我操這麼帥→我操這麼萌"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125908998813802496",
+            "3_2125908998809702400"
+          ]
+        },
+        "author_id": "2076454167431049216",
+        "conversation_id": "2125909007483416925",
+        "created_at": "2026-11-26T11:06:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125909007483416925"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sLbBb6baUM",
+              "end": 28,
+              "expanded_url": "https://x.com/IziumiHana/status/2125909007483416925/photo/1",
+              "media_key": "3_2125908998813802496",
+              "start": 5,
+              "url": "https://t.co/sLbBb6baUM"
+            },
+            {
+              "display_url": "pic.x.com/sLbBb6baUM",
+              "end": 28,
+              "expanded_url": "https://x.com/IziumiHana/status/2125909007483416925/photo/2",
+              "media_key": "3_2125908998809702400",
+              "start": 5,
+              "url": "https://t.co/sLbBb6baUM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125909007483416925",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125908998813802496"
+          },
+          {
+            "media_key": "3_2125908998809702400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2133,
+          "like_count": 105,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "两年变化 https://t.co/sLbBb6baUM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2126331526527033820",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 150,
+          "like_count": 1075,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 310
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T23:52:09.000Z",
+        "description": "精分/负能量👾/互fo私信呀（不fo黄推）/想受到很多关注🥺",
+        "id": "2076454167431049216",
+        "is_identity_verified": false,
+        "location": "东京",
+        "most_recent_tweet_id": "2126294883946344761",
+        "name": "椅子咪",
+        "pinned_tweet_id": "2112436842960417242",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076454167431049216/1791534345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112427687067475968/GBGeBtqv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1059,
+          "following_count": 201,
+          "like_count": 1101,
+          "listed_count": 2,
+          "media_count": 78,
+          "tweet_count": 401
+        },
+        "url": "",
+        "username": "IziumiHana",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

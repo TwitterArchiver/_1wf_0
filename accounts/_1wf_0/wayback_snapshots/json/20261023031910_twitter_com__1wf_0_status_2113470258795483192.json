@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2113470258795483192",
+    "created_at": "2026-10-23T03:19:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T04:19:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113470258795483192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2106797616399110144",
+          "start": 3,
+          "username": "H3arts7eaI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113470258795483192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113234153298874656",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @H3arts7eaI: 如果真的有一键删除按钮你真的会毫不犹豫按下去吗，删除他第一次向你示好，删除他察觉你的难过搂住你的肩膀安慰你，删除他看到你难堪后稳稳接住你，删除他和你说的每一句话，做的每一件事。真的舍得吗，几年，十几年的时光在一刹那间清零。那些最美好的，最珍贵的，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2113470258795483192",
+        "created_at": "2026-10-23T03:19:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113470258795483192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2106797616399110144",
+              "start": 3,
+              "username": "H3arts7eaI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113470258795483192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113234153298874656",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @H3arts7eaI: 如果真的有一键删除按钮你真的会毫不犹豫按下去吗，删除他第一次向你示好，删除他察觉你的难过搂住你的肩膀安慰你，删除他看到你难堪后稳稳接住你，删除他和你说的每一句话，做的每一件事。真的舍得吗，几年，十几年的时光在一刹那间清零。那些最美好的，最珍贵的，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106797616399110144",
+        "conversation_id": "2113234153298874656",
+        "created_at": "2026-10-22T11:40:58.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113234153298874656"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113234153298874656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 7463,
+          "like_count": 327,
+          "quote_count": 5,
+          "reply_count": 43,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "如果真的有一键删除按钮你真的会毫不犹豫按下去吗，删除他第一次向你示好，删除他察觉你的难过搂住你的肩膀安慰你，删除他看到你难堪后稳稳接住你，删除他和你说的每一句话，做的每一件事。真的舍得吗，几年，十几年的时光在一刹那间清零。那些最美好的，最珍贵的，最难忘的都要删掉吗。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2113470258795483192",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 103,
+          "like_count": 805,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 397
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T17:26:28.000Z",
+        "description": "🚪52+v 纯绿\n随便玩玩\nswitch 泛性恋\n来找我玩 https://t.co/QrODuIO9oP",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sofia40506",
+                "end": 53,
+                "expanded_url": "https://ngl.link/sofia40506",
+                "start": 30,
+                "url": "https://t.co/QrODuIO9oP"
+              }
+            ]
+          }
+        },
+        "id": "2106797616399110144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113310377803231447",
+        "name": "sofia",
+        "pinned_tweet_id": "2107412907697062134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106797616399110144/1791307349",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106798554220228609/RqjXBSen_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 10,
+          "like_count": 378,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 570
+        },
+        "url": "",
+        "username": "H3arts7eaI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

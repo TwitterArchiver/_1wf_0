@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2110199376144740862",
+    "created_at": "2026-10-14T17:27:34.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T18:27:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110422272196722867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1544353822767661056",
+          "start": 0,
+          "username": "nowar45580344"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110422272196722867",
+    "in_reply_to_user_id": "1544353822767661056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110373997439525151",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nowar45580344 谢谢谢谢谢谢☺️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T17:27:34.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:27:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110422272196722867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1544353822767661056",
+              "start": 0,
+              "username": "nowar45580344"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110422272196722867",
+        "in_reply_to_user_id": "1544353822767661056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110373997439525151",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nowar45580344 谢谢谢谢谢谢☺️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1544353822767661056",
+        "conversation_id": "2110199376144740862",
+        "created_at": "2026-10-14T14:15:44.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110373997439525151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075670932119859200",
+              "start": 0,
+              "username": "_1wf_0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110373997439525151",
+        "in_reply_to_user_id": "2075670932119859200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110199376144740862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_1wf_0 生日快乐，别感冒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2110422272196722867",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 105,
+          "like_count": 756,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 356
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-05T16:13:47.000Z",
+        "description": "互关 | 投机 | 哲学 | SI | 一切都是周期 | BIG Beatles fan\n不打算冲老马工资，单纯爱上X扯淡，已耍起\nIf you see my like, I came over from Beatles content.",
+        "id": "1544353822767661056",
+        "is_identity_verified": false,
+        "location": "Liverpool",
+        "most_recent_tweet_id": "2110421959741964340",
+        "name": "天多（Tendo）",
+        "pinned_tweet_id": "2107651369377386609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1544353822767661056/1791286378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107468861146873857/Gy34u2Ue_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2105,
+          "following_count": 2297,
+          "like_count": 2952,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 2320
+        },
+        "url": "",
+        "username": "nowar45580344",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

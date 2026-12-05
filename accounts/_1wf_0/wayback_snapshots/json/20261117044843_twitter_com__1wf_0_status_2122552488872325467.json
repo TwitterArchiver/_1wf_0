@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122552488872325467",
+    "created_at": "2026-11-17T04:48:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:48:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122552488872325467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2122519935167705088",
+          "start": 3,
+          "username": "tongtlliii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122552488872325467",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122524073553236328",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tongtlliii: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n有双向情感障碍没办法生活\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1*66🧧 11月31开 记得查收 #上…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 669,
+        "media_key": "3_2122524056184668160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS4YiwbwAAUaV-.jpg",
+        "width": 822
+      },
+      {
+        "height": 1718,
+        "media_key": "3_2122524056197226497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS4YizbYAEd62s.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1756,
+        "media_key": "3_2122524056192946176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS4YiyaEAA07oB.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1726,
+        "media_key": "3_2122524056188866560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS4Yixb0AAWQRb.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122552488872325467",
+        "created_at": "2026-11-17T04:48:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:48:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122552488872325467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2122519935167705088",
+              "start": 3,
+              "username": "tongtlliii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122552488872325467",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122524073553236328",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tongtlliii: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n有双向情感障碍没办法生活\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1*66🧧 11月31开 记得查收 #上…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122524056184668160",
+            "3_2122524056197226497",
+            "3_2122524056192946176",
+            "3_2122524056188866560"
+          ]
+        },
+        "author_id": "2122519935167705088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122524073553236328",
+        "created_at": "2026-11-17T02:55:48.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:55:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122524073553236328"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 124,
+              "start": 121,
+              "tag": "上海"
+            },
+            {
+              "end": 130,
+              "start": 125,
+              "tag": "电子宠物"
+            },
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "萝莉"
+            },
+            {
+              "end": 138,
+              "start": 135,
+              "tag": "少萝"
+            },
+            {
+              "end": 142,
+              "start": 139,
+              "tag": "幼女"
+            },
+            {
+              "end": 146,
+              "start": 143,
+              "tag": "反差"
+            },
+            {
+              "end": 150,
+              "start": 147,
+              "tag": "非绿"
+            },
+            {
+              "end": 154,
+              "start": 151,
+              "tag": "榨精"
+            },
+            {
+              "end": 158,
+              "start": 155,
+              "tag": "站街"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5JF4AOfvw7",
+              "end": 182,
+              "expanded_url": "https://x.com/tongtlliii/status/2122524073553236328/photo/1",
+              "media_key": "3_2122524056184668160",
+              "start": 159,
+              "url": "https://t.co/5JF4AOfvw7"
+            },
+            {
+              "display_url": "pic.x.com/5JF4AOfvw7",
+              "end": 182,
+              "expanded_url": "https://x.com/tongtlliii/status/2122524073553236328/photo/2",
+              "media_key": "3_2122524056197226497",
+              "start": 159,
+              "url": "https://t.co/5JF4AOfvw7"
+            },
+            {
+              "display_url": "pic.x.com/5JF4AOfvw7",
+              "end": 182,
+              "expanded_url": "https://x.com/tongtlliii/status/2122524073553236328/photo/3",
+              "media_key": "3_2122524056192946176",
+              "start": 159,
+              "url": "https://t.co/5JF4AOfvw7"
+            },
+            {
+              "display_url": "pic.x.com/5JF4AOfvw7",
+              "end": 182,
+              "expanded_url": "https://x.com/tongtlliii/status/2122524073553236328/photo/4",
+              "media_key": "3_2122524056188866560",
+              "start": 159,
+              "url": "https://t.co/5JF4AOfvw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122524073553236328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122524056184668160"
+          },
+          {
+            "media_key": "3_2122524056197226497"
+          },
+          {
+            "media_key": "3_2122524056192946176"
+          },
+          {
+            "media_key": "3_2122524056188866560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n有双向情感障碍没办法生活\n除了口令其他不回复 喜欢礼貌的\n转发➕评论11➕点赞抽3*免费电子宠物三天 1*66🧧 11月31开 记得查收 #上海 #电子宠物 #萝莉 #少萝 #幼女 #反差 #非绿 #榨精 #站街 https://t.co/5JF4AOfvw7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122552488872325467",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 111,
+          "like_count": 985,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 377
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T02:40:15.000Z",
+        "description": "想找个金主\n接爸爸活\n代付到指定金额可以免费线下\n上海",
+        "id": "2122519935167705088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122526390901961025",
+        "name": "小彤",
+        "pinned_tweet_id": "2122524073553236328",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122519935167705088/1794883337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122520614091276288/RUfXBeE8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 1,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "tongtlliii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

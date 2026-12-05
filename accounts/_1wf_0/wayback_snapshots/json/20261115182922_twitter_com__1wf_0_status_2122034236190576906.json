@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117290706335076352",
+        "3_2117290706305716224",
+        "3_2117290706301521920"
+      ],
+      "media_source_tweet_id": [
+        "2117290745862467666",
+        "2117290745862467666",
+        "2117290745862467666"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122034236190576906",
+    "created_at": "2026-11-15T18:29:22.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T19:29:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122034236190576906"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 107,
+          "start": 102,
+          "tag": "电子女友"
+        },
+        {
+          "end": 112,
+          "start": 109,
+          "tag": "线下"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2106287509256671232",
+          "start": 3,
+          "username": "Mirikihgy5"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/g8T6WFCPKD",
+          "end": 136,
+          "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/1",
+          "media_key": "3_2117290706335076352",
+          "start": 113,
+          "url": "https://t.co/g8T6WFCPKD"
+        },
+        {
+          "display_url": "pic.x.com/g8T6WFCPKD",
+          "end": 136,
+          "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/2",
+          "media_key": "3_2117290706305716224",
+          "start": 113,
+          "url": "https://t.co/g8T6WFCPKD"
+        },
+        {
+          "display_url": "pic.x.com/g8T6WFCPKD",
+          "end": 136,
+          "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/3",
+          "media_key": "3_2117290706301521920",
+          "start": 113,
+          "url": "https://t.co/g8T6WFCPKD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122034236190576906",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117290706335076352"
+      },
+      {
+        "media_key": "3_2117290706305716224"
+      },
+      {
+        "media_key": "3_2117290706301521920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117290745862467666",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mirikihgy5: 你好，我是小静07/160/89，一个讨口子，一个很需要米的乞丐小女孩，，家里人不管我现在跟朋友一起合租很需要米，许愿天使降临，求求大家帮助我吧！可以验证！欢迎互fo互转。#电子女友  #线下 https://t.co/g8T6WFCPKD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117290706335076352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIgrfVWkAAKYQ2.jpg",
+        "width": 1536
+      },
+      {
+        "height": 958,
+        "media_key": "3_2117290706305716224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIgrfOWkAA0dM4.jpg",
+        "width": 750
+      },
+      {
+        "height": 975,
+        "media_key": "3_2117290706301521920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIgrfNWkAAnMYl.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117290706335076352",
+            "3_2117290706305716224",
+            "3_2117290706301521920"
+          ],
+          "media_source_tweet_id": [
+            "2117290745862467666",
+            "2117290745862467666",
+            "2117290745862467666"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122034236190576906",
+        "created_at": "2026-11-15T18:29:22.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:29:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122034236190576906"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 107,
+              "start": 102,
+              "tag": "电子女友"
+            },
+            {
+              "end": 112,
+              "start": 109,
+              "tag": "线下"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2106287509256671232",
+              "start": 3,
+              "username": "Mirikihgy5"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 136,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/1",
+              "media_key": "3_2117290706335076352",
+              "start": 113,
+              "url": "https://t.co/g8T6WFCPKD"
+            },
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 136,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/2",
+              "media_key": "3_2117290706305716224",
+              "start": 113,
+              "url": "https://t.co/g8T6WFCPKD"
+            },
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 136,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/3",
+              "media_key": "3_2117290706301521920",
+              "start": 113,
+              "url": "https://t.co/g8T6WFCPKD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122034236190576906",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117290706335076352"
+          },
+          {
+            "media_key": "3_2117290706305716224"
+          },
+          {
+            "media_key": "3_2117290706301521920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117290745862467666",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mirikihgy5: 你好，我是小静07/160/89，一个讨口子，一个很需要米的乞丐小女孩，，家里人不管我现在跟朋友一起合租很需要米，许愿天使降临，求求大家帮助我吧！可以验证！欢迎互fo互转。#电子女友  #线下 https://t.co/g8T6WFCPKD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117290706335076352",
+            "3_2117290706305716224",
+            "3_2117290706301521920"
+          ]
+        },
+        "author_id": "2106287509256671232",
+        "conversation_id": "2117290745862467666",
+        "created_at": "2026-11-02T16:20:25.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:20:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117290745862467666"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 91,
+              "start": 86,
+              "tag": "电子女友"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "线下"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 120,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/1",
+              "media_key": "3_2117290706335076352",
+              "start": 97,
+              "url": "https://t.co/g8T6WFCPKD"
+            },
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 120,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/2",
+              "media_key": "3_2117290706305716224",
+              "start": 97,
+              "url": "https://t.co/g8T6WFCPKD"
+            },
+            {
+              "display_url": "pic.x.com/g8T6WFCPKD",
+              "end": 120,
+              "expanded_url": "https://x.com/Mirikihgy5/status/2117290745862467666/photo/3",
+              "media_key": "3_2117290706301521920",
+              "start": 97,
+              "url": "https://t.co/g8T6WFCPKD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117290745862467666",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117290706335076352"
+          },
+          {
+            "media_key": "3_2117290706305716224"
+          },
+          {
+            "media_key": "3_2117290706301521920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4154,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "你好，我是小静07/160/89，一个讨口子，一个很需要米的乞丐小女孩，，家里人不管我现在跟朋友一起合租很需要米，许愿天使降临，求求大家帮助我吧！可以验证！欢迎互fo互转。#电子女友  #线下 https://t.co/g8T6WFCPKD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122034236190576906",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 112,
+          "like_count": 957,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 360
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T07:38:43.000Z",
+        "description": "我是小静我需要天使拯救我\n请入门和我一起玩吧\n欢迎互转互fo！\n📍广州",
+        "id": "2106287509256671232",
+        "is_identity_verified": false,
+        "location": "🚪188/288/388/520/1314",
+        "most_recent_tweet_id": "2121914266542629075",
+        "name": "Miriki",
+        "pinned_tweet_id": "2117290745862467666",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106287509256671232/1791187222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106288160753745920/d6xugPPR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139,
+          "following_count": 24,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "Mirikihgy5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

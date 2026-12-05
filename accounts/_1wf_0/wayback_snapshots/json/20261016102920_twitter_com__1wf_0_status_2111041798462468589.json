@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2111041798462468589",
+    "created_at": "2026-10-16T10:29:20.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:29:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111041798462468589"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zouz0201/statu…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/zouz0201/status/2110728375358927258",
+          "start": 2,
+          "url": "https://t.co/KpOhgKASKx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111041798462468589",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110728375358927258",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哦 https://t.co/KpOhgKASKx"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2111041798462468589",
+        "created_at": "2026-10-16T10:29:20.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111041798462468589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zouz0201/statu…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/zouz0201/status/2110728375358927258",
+              "start": 2,
+              "url": "https://t.co/KpOhgKASKx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111041798462468589",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110728375358927258",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦 https://t.co/KpOhgKASKx"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935828166960177152",
+        "conversation_id": "2110728375358927258",
+        "created_at": "2026-10-15T13:43:54.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:43:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110728375358927258"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110728375358927258",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 5085,
+          "like_count": 204,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "我这一辈子都在倒贴。钱给了。时间给了，爱给了，到头来什么都没有得到，还要接受那么多的伤害求着人家别不要我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着 痛。\n@lnyzhn761700 ᰔ　\n主頁查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "🚪88 ",
+        "most_recent_tweet_id": "2111041798462468589",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2095495734032556501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 105,
+          "like_count": 762,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 362
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T22:33:12.000Z",
+        "description": "我想发什么发什么本质复制狗\n你上推特都能破防我还有啥好说的\n交友欢迎欢迎呀❍⩊❍",
+        "id": "1935828166960177152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111040273753178550",
+        "name": "枯花咲",
+        "pinned_tweet_id": "2110776895029838275",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935828166960177152/1751162419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101106926759329792/YwUSDW0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 470,
+          "following_count": 99,
+          "like_count": 1246,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 424
+        },
+        "url": "",
+        "username": "zouz0201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2121526757018964048",
+    "created_at": "2026-11-14T08:52:49.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:52:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121526757018964048"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2090466556107280384",
+          "start": 3,
+          "username": "isekai_rina"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/4J",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/4J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121526757018964048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2090476449820266723",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @isekai_rina: ♡about me\n这里异世界 ip福建 157\n互fo互转欢迎 想认识同风格的女孩\n直fo就是喜欢你 你喜欢我我就喜欢你\n互关可以来sl我我很温良！可以找我玩游戏和聊天！\n是一个可爱的穿孔爱好者\np3是门槛表喵 https://t.co/4J…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1921,
+        "media_key": "3_2090476416634945537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQLdOaDbgAEHNkr.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2090476416655822848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQLdOaIaEAA6m2q.jpg",
+        "width": 1152
+      },
+      {
+        "height": 1487,
+        "media_key": "3_2090476416852983808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQLdOa3agAAvE_b.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2121526757018964048",
+        "created_at": "2026-11-14T08:52:49.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121526757018964048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2090466556107280384",
+              "start": 3,
+              "username": "isekai_rina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/4J",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/4J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121526757018964048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2090476449820266723",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @isekai_rina: ♡about me\n这里异世界 ip福建 157\n互fo互转欢迎 想认识同风格的女孩\n直fo就是喜欢你 你喜欢我我就喜欢你\n互关可以来sl我我很温良！可以找我玩游戏和聊天！\n是一个可爱的穿孔爱好者\np3是门槛表喵 https://t.co/4J…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2090476416634945537",
+            "3_2090476416655822848",
+            "3_2090476416852983808"
+          ]
+        },
+        "author_id": "2090466556107280384",
+        "conversation_id": "2090476449820266723",
+        "created_at": "2026-08-20T16:29:59.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-20T17:29:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2090476449820266723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4J3FjO39Xn",
+              "end": 130,
+              "expanded_url": "https://x.com/isekai_rina/status/2090476449820266723/photo/1",
+              "media_key": "3_2090476416634945537",
+              "start": 107,
+              "url": "https://t.co/4J3FjO39Xn"
+            },
+            {
+              "display_url": "pic.x.com/4J3FjO39Xn",
+              "end": 130,
+              "expanded_url": "https://x.com/isekai_rina/status/2090476449820266723/photo/2",
+              "media_key": "3_2090476416655822848",
+              "start": 107,
+              "url": "https://t.co/4J3FjO39Xn"
+            },
+            {
+              "display_url": "pic.x.com/4J3FjO39Xn",
+              "end": 130,
+              "expanded_url": "https://x.com/isekai_rina/status/2090476449820266723/photo/3",
+              "media_key": "3_2090476416852983808",
+              "start": 107,
+              "url": "https://t.co/4J3FjO39Xn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2090476449820266723",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2090476416634945537"
+          },
+          {
+            "media_key": "3_2090476416655822848"
+          },
+          {
+            "media_key": "3_2090476416852983808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 6672,
+          "like_count": 34,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "♡about me\n这里异世界 ip福建 157\n互fo互转欢迎 想认识同风格的女孩\n直fo就是喜欢你 你喜欢我我就喜欢你\n互关可以来sl我我很温良！可以找我玩游戏和聊天！\n是一个可爱的穿孔爱好者\np3是门槛表喵 https://t.co/4J3FjO39Xn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2121526757018964048",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 229,
+          "following_count": 110,
+          "like_count": 954,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 357
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T15:54:28.000Z",
+        "description": "一个问题5米 不闲聊不接线下\n🚪20/52/188/258 验证视频18.88\n在线时间是晚上和凌晨，不能及时回复抱歉",
+        "id": "2090466556107280384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121510577793319394",
+        "name": "宇宙之神",
+        "pinned_tweet_id": "2090476449820266723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090466556107280384/1787244301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090480178636193792/KJog0Naa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 70,
+          "like_count": 793,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 146
+        },
+        "url": "",
+        "username": "isekai_rina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
