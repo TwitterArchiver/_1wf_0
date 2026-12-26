@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123023098144555008"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2123024942577090648",
+    "created_at": "2026-11-18T12:06:04.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T12:58:46.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123023105002246519",
+      "2123024942577090648"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BI41rRC2t4",
+          "end": 108,
+          "expanded_url": "https://x.com/_1wf_0/status/2123024942577090648/photo/1",
+          "media_key": "3_2123023098144555008",
+          "start": 85,
+          "url": "https://t.co/BI41rRC2t4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123024942577090648",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123023098144555008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "一群母狗公畜主頁照片也沒有 一照鏡子原來是輻射照過的豬頭肉 出過國嗎別說國了 出過你家村嗎 看看抖音學會幾句土雷 中味 就拿出來用了 也只會這兩句 你爹當初不如射牆上了 https://t.co/BI41rRC2t4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123023098144555008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ-Qm7bAAAr5FX.jpg",
+        "width": 1753
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123023098144555008"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2123023105002246519",
+        "created_at": "2026-11-18T11:58:46.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:58:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123023105002246519",
+          "2123024942577090648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3LsaQb64aX",
+              "end": 101,
+              "expanded_url": "https://x.com/_1wf_0/status/2123023105002246519/photo/1",
+              "media_key": "3_2123023098144555008",
+              "start": 78,
+              "url": "https://t.co/3LsaQb64aX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123023105002246519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123023098144555008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一群母狗公畜主頁照片也沒有 一照鏡子原來是輻射照過的豬頭肉 出過國嗎別說國了 出過你家村嗎 看看抖音學會幾句土雷 中味 就拿出來用了 你爹當初不如射牆上了 https://t.co/3LsaQb64aX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123023098144555008"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2123024942577090648",
+        "created_at": "2026-11-18T12:06:04.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:58:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123023105002246519",
+          "2123024942577090648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BI41rRC2t4",
+              "end": 108,
+              "expanded_url": "https://x.com/_1wf_0/status/2123024942577090648/photo/1",
+              "media_key": "3_2123023098144555008",
+              "start": 85,
+              "url": "https://t.co/BI41rRC2t4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123024942577090648",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123023098144555008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一群母狗公畜主頁照片也沒有 一照鏡子原來是輻射照過的豬頭肉 出過國嗎別說國了 出過你家村嗎 看看抖音學會幾句土雷 中味 就拿出來用了 也只會這兩句 你爹當初不如射牆上了 https://t.co/BI41rRC2t4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2123024942577090648",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 111,
+          "like_count": 989,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 354
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

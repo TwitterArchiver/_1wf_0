@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075670932119859200",
+    "conversation_id": "2128348852897906951",
+    "created_at": "2026-12-03T17:08:23.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T18:08:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128536839309103286"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2099746026643173376",
+          "start": 0,
+          "username": "Mokoka_x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128536839309103286",
+    "in_reply_to_user_id": "2099746026643173376",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128348852897906951",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mokoka_x 快點去死"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2104,
+        "media_key": "3_2128348804835352576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlp9iZWoAA8AMg.jpg",
+        "width": 1439
+      },
+      {
+        "height": 1455,
+        "media_key": "3_2128348823344877568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlp-nWXkAAxe5W.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1288,
+        "media_key": "3_2128348838343725057",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlp_fOX0AE_GOI.jpg",
+        "width": 1044
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075670932119859200",
+        "conversation_id": "2128348852897906951",
+        "created_at": "2026-12-03T17:08:23.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T18:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128536839309103286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2099746026643173376",
+              "start": 0,
+              "username": "Mokoka_x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128536839309103286",
+        "in_reply_to_user_id": "2099746026643173376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128348852897906951",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mokoka_x 快點去死"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128348804835352576",
+            "3_2128348823344877568",
+            "3_2128348838343725057"
+          ]
+        },
+        "author_id": "2099746026643173376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jackie Chan",
+              "id": "900129701338861568",
+              "name": "Jackie Chan"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Jackie Chan",
+              "id": "900129701338861568",
+              "name": "Jackie Chan"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Jackie Chan",
+              "id": "900129701338861568",
+              "name": "Jackie Chan"
+            }
+          }
+        ],
+        "conversation_id": "2128348852897906951",
+        "created_at": "2026-12-03T04:41:23.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128348852897906951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e8Sdcw3wz4",
+              "end": 157,
+              "expanded_url": "https://x.com/Mokoka_x/status/2128348852897906951/photo/1",
+              "media_key": "3_2128348804835352576",
+              "start": 134,
+              "url": "https://t.co/e8Sdcw3wz4"
+            },
+            {
+              "display_url": "pic.x.com/e8Sdcw3wz4",
+              "end": 157,
+              "expanded_url": "https://x.com/Mokoka_x/status/2128348852897906951/photo/2",
+              "media_key": "3_2128348823344877568",
+              "start": 134,
+              "url": "https://t.co/e8Sdcw3wz4"
+            },
+            {
+              "display_url": "pic.x.com/e8Sdcw3wz4",
+              "end": 157,
+              "expanded_url": "https://x.com/Mokoka_x/status/2128348852897906951/photo/3",
+              "media_key": "3_2128348838343725057",
+              "start": 134,
+              "url": "https://t.co/e8Sdcw3wz4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128348852897906951",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128348804835352576"
+          },
+          {
+            "media_key": "3_2128348823344877568"
+          },
+          {
+            "media_key": "3_2128348838343725057"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "成龙目前的身体状况，远比外界预想的要糟糕得多 \n\n所幸在顶级药物与顶尖医疗团队的维持下，目前的评估是还能再活两年 \n\n尽管坊间早已多次传出他升天的消息，但肉眼可见的机能衰退已是不争的事实 \n\n针对他的近况，香港一位高人曾毫不掩饰地给出过极高调的评价，只有两个字，活该\n早在2025年底至2026年上半年，便有目击者在香港浸会医院拍到他脚贴理疗贴布、拄着金属拐杖的画面，全程需要林凤娇搀扶，步履蹒跚 \n\n到了2026年4月的电影节以及7月的内地商业活动，现场流出的无滤镜生图进一步印证了外界的判断\n他的双腿膝盖关节已明显向内弯折变形，无法自然伸直，上下台阶必须有人死死搀扶，行走时脚底拖沓，根本不敢发力 \n\n据传，2026年7月至10月他在哈萨克斯坦拍摄《飞鹰计划4》以及筹备《捕风追影2》期间，身体负荷已彻底触及极限\n香港可靠消息指，他在片场不得不频繁吞服强效止痛药来维持基本状态 \n\n那些看似亲自上阵的高危动作镜头，实则大量依赖替身与后期换脸技术，他本人如今连最基本的跑跳都已显得极度吃力"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1315,
+          "impression_count": 2819109,
+          "like_count": 4882,
+          "quote_count": 135,
+          "reply_count": 426,
+          "retweet_count": 585
+        },
+        "reply_settings": "everyone",
+        "text": "成龙目前的身体状况，远比外界预想的要糟糕得多 \n\n所幸在顶级药物与顶尖医疗团队的维持下，目前的评估是还能再活两年 \n\n尽管坊间早已多次传出他升天的消息，但肉眼可见的机能衰退已是不争的事实 \n\n针对他的近况，香港一位高人曾毫不掩饰地给出过极高调的评价，只有两个字，活该 https://t.co/e8Sdcw3wz4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "世界的角落",
+        "most_recent_tweet_id": "2128536839309103286",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 151,
+          "like_count": 1088,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 339
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T06:25:36.000Z",
+        "description": "过去的 准确率大于9%\n未来的 准确率大于7%\n10 2 11 18 25 1 11",
+        "id": "2099746026643173376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128476417935515688",
+        "name": "Mokoka",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099746026643173376/1793109246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114311462672072704/Si4_NU-O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11279,
+          "following_count": 6764,
+          "like_count": 4337,
+          "listed_count": 6,
+          "media_count": 216,
+          "tweet_count": 2891
+        },
+        "url": "",
+        "username": "Mokoka_x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

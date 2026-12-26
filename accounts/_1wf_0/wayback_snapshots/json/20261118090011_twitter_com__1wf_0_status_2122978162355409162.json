@@ -1,0 +1,447 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117683263875817472",
+        "3_2117683263884161024",
+        "3_2117683263896797184"
+      ],
+      "media_source_tweet_id": [
+        "2117683272096645428",
+        "2117683272096645428",
+        "2117683272096645428"
+      ]
+    },
+    "author_id": "2075670932119859200",
+    "conversation_id": "2122978162355409162",
+    "created_at": "2026-11-18T09:00:11.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:00:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122978162355409162"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 18,
+          "start": 14,
+          "tag": "cos"
+        },
+        {
+          "end": 23,
+          "start": 19,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 29,
+          "start": 24,
+          "tag": "新人下海"
+        },
+        {
+          "end": 34,
+          "start": 30,
+          "tag": "找爸爸"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "87296952",
+          "start": 3,
+          "username": "RussArco"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LVT33v1lj5",
+          "end": 58,
+          "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/1",
+          "media_key": "3_2117683263875817472",
+          "start": 35,
+          "url": "https://t.co/LVT33v1lj5"
+        },
+        {
+          "display_url": "pic.x.com/LVT33v1lj5",
+          "end": 58,
+          "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/2",
+          "media_key": "3_2117683263884161024",
+          "start": 35,
+          "url": "https://t.co/LVT33v1lj5"
+        },
+        {
+          "display_url": "pic.x.com/LVT33v1lj5",
+          "end": 58,
+          "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/3",
+          "media_key": "3_2117683263896797184",
+          "start": 35,
+          "url": "https://t.co/LVT33v1lj5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122978162355409162",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2117683263875817472"
+      },
+      {
+        "media_key": "3_2117683263884161024"
+      },
+      {
+        "media_key": "3_2117683263896797184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117683272096645428",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RussArco: #cos #门槛妹 #新人下海 #找爸爸 https://t.co/LVT33v1lj5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1521,
+        "media_key": "3_2117683263875817472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOFtWIboAAFmW1.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1436,
+        "media_key": "3_2117683263884161024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOFtWKa8AAv_fb.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1369,
+        "media_key": "3_2117683263896797184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOFtWNbwAAqYgL.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117683263875817472",
+            "3_2117683263884161024",
+            "3_2117683263896797184"
+          ],
+          "media_source_tweet_id": [
+            "2117683272096645428",
+            "2117683272096645428",
+            "2117683272096645428"
+          ]
+        },
+        "author_id": "2075670932119859200",
+        "conversation_id": "2122978162355409162",
+        "created_at": "2026-11-18T09:00:11.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:00:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122978162355409162"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 14,
+              "tag": "cos"
+            },
+            {
+              "end": 23,
+              "start": 19,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 29,
+              "start": 24,
+              "tag": "新人下海"
+            },
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "找爸爸"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "87296952",
+              "start": 3,
+              "username": "RussArco"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 58,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/1",
+              "media_key": "3_2117683263875817472",
+              "start": 35,
+              "url": "https://t.co/LVT33v1lj5"
+            },
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 58,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/2",
+              "media_key": "3_2117683263884161024",
+              "start": 35,
+              "url": "https://t.co/LVT33v1lj5"
+            },
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 58,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/3",
+              "media_key": "3_2117683263896797184",
+              "start": 35,
+              "url": "https://t.co/LVT33v1lj5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122978162355409162",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117683263875817472"
+          },
+          {
+            "media_key": "3_2117683263884161024"
+          },
+          {
+            "media_key": "3_2117683263896797184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117683272096645428",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RussArco: #cos #门槛妹 #新人下海 #找爸爸 https://t.co/LVT33v1lj5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117683263875817472",
+            "3_2117683263884161024",
+            "3_2117683263896797184"
+          ]
+        },
+        "author_id": "87296952",
+        "conversation_id": "2117683272096645428",
+        "created_at": "2026-11-03T18:20:11.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:20:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117683272096645428"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "cos"
+            },
+            {
+              "end": 9,
+              "start": 5,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 15,
+              "start": 10,
+              "tag": "新人下海"
+            },
+            {
+              "end": 20,
+              "start": 16,
+              "tag": "找爸爸"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 44,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/1",
+              "media_key": "3_2117683263875817472",
+              "start": 21,
+              "url": "https://t.co/LVT33v1lj5"
+            },
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 44,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/2",
+              "media_key": "3_2117683263884161024",
+              "start": 21,
+              "url": "https://t.co/LVT33v1lj5"
+            },
+            {
+              "display_url": "pic.x.com/LVT33v1lj5",
+              "end": 44,
+              "expanded_url": "https://x.com/RussArco/status/2117683272096645428/photo/3",
+              "media_key": "3_2117683263896797184",
+              "start": 21,
+              "url": "https://t.co/LVT33v1lj5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117683272096645428",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117683263875817472"
+          },
+          {
+            "media_key": "3_2117683263884161024"
+          },
+          {
+            "media_key": "3_2117683263896797184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 566,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "#cos #门槛妹 #新人下海 #找爸爸 https://t.co/LVT33v1lj5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T19:59:15.000Z",
+        "description": "活着淚。\n@lnyzhn761700 ᰔ \n主頁查成分回fo\n純綠推没有線下再問雞巴劈碎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "lnyzhn761700"
+              }
+            ]
+          }
+        },
+        "id": "2075670932119859200",
+        "is_identity_verified": false,
+        "location": "你在世界的角落找到我了嗎",
+        "most_recent_tweet_id": "2122978162355409162",
+        "name": "好痛苦可能因為是青少年2.0",
+        "pinned_tweet_id": "2121174624411242672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075670932119859200/1788385992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095268782671622144/6izct57d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 110,
+          "like_count": 987,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 349
+        },
+        "url": "",
+        "username": "_1wf_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-03T22:14:45.000Z",
+        "description": "门槛：188—520—1314\n\n前世被冻结 希望大家喜欢我 语音验证免费\n160 40kg 坐标请私信 喜欢有礼貌爽快的门哥\n希望大家互相信任 多多分辨～\n接线下 可面付 ⚠️要先过门哦",
+        "id": "87296952",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2122957503831126192",
+        "name": "蛋蛋",
+        "pinned_tweet_id": "2117683272096645428",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/87296952/1791560580",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108583968350367744/GlDvLX1y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 220,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "RussArco",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
